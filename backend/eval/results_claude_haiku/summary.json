@@ -1,0 +1,216 @@
+{
+ "versions": {
+  "v1": {
+   "label": "V1 LLM alone",
+   "n": 30,
+   "n_graded": 30,
+   "correctness": 2.7,
+   "correctness_answerable": 2.292,
+   "faithfulness": null,
+   "recall_at_k": null,
+   "recall_any": null,
+   "tool_called_ok": null,
+   "tool_value_ok": 0.8,
+   "refusal_ok": 0.833,
+   "false_refusal": 0.625,
+   "avg_latency_s": 2.979,
+   "avg_cost_usd": 0.0,
+   "avg_llm_calls": 1,
+   "retried": null,
+   "by_type": {
+    "docs": {
+     "n": 14,
+     "n_graded": 14,
+     "correctness": 1.429,
+     "faithfulness": null
+    },
+    "tool": {
+     "n": 5,
+     "n_graded": 5,
+     "correctness": 5,
+     "faithfulness": null
+    },
+    "both": {
+     "n": 5,
+     "n_graded": 5,
+     "correctness": 2,
+     "faithfulness": null
+    },
+    "unanswerable": {
+     "n": 6,
+     "n_graded": 6,
+     "correctness": 4.333,
+     "faithfulness": null
+    }
+   }
+  },
+  "v2": {
+   "label": "V2 AskAgent",
+   "n": 30,
+   "n_graded": 30,
+   "correctness": 4.7,
+   "correctness_answerable": 4.625,
+   "faithfulness": 4.893,
+   "recall_at_k": 1.0,
+   "recall_any": 1.0,
+   "tool_called_ok": 0.9,
+   "tool_value_ok": 0.9,
+   "refusal_ok": 1.0,
+   "false_refusal": 0.042,
+   "avg_latency_s": 11.108,
+   "avg_cost_usd": 0.001,
+   "avg_llm_calls": 4.433,
+   "retried": 0.133,
+   "by_type": {
+    "docs": {
+     "n": 14,
+     "n_graded": 14,
+     "correctness": 4.571,
+     "faithfulness": 4.857
+    },
+    "tool": {
+     "n": 5,
+     "n_graded": 5,
+     "correctness": 5,
+     "faithfulness": 5
+    },
+    "both": {
+     "n": 5,
+     "n_graded": 5,
+     "correctness": 4.4,
+     "faithfulness": 4.8
+    },
+    "unanswerable": {
+     "n": 6,
+     "n_graded": 6,
+     "correctness": 5,
+     "faithfulness": 5
+    }
+   }
+  },
+  "v3": {
+   "label": "V3 AskAgent + ReAct",
+   "n": 30,
+   "n_graded": 30,
+   "correctness": 4.767,
+   "correctness_answerable": 4.708,
+   "faithfulness": 4.889,
+   "recall_at_k": 1.0,
+   "recall_any": 1.0,
+   "tool_called_ok": 0.9,
+   "tool_value_ok": 1.0,
+   "refusal_ok": 1.0,
+   "false_refusal": 0.0,
+   "avg_latency_s": 12.504,
+   "avg_cost_usd": 0.002,
+   "avg_llm_calls": 4.833,
+   "retried": 0.067,
+   "by_type": {
+    "docs": {
+     "n": 14,
+     "n_graded": 14,
+     "correctness": 4.5,
+     "faithfulness": 4.929
+    },
+    "tool": {
+     "n": 5,
+     "n_graded": 5,
+     "correctness": 5,
+     "faithfulness": 5
+    },
+    "both": {
+     "n": 5,
+     "n_graded": 5,
+     "correctness": 5,
+     "faithfulness": 4.6
+    },
+    "unanswerable": {
+     "n": 6,
+     "n_graded": 6,
+     "correctness": 5,
+     "faithfulness": 5
+    }
+   }
+  }
+ },
+ "paired": {
+  "ids": [
+   "B01",
+   "B02",
+   "B03",
+   "B04",
+   "B05",
+   "D01",
+   "D02",
+   "D03",
+   "D04",
+   "D05",
+   "D06",
+   "D07",
+   "D08",
+   "D09",
+   "D10",
+   "D11",
+   "D12",
+   "D13",
+   "D14",
+   "T01",
+   "T02",
+   "T03",
+   "T04",
+   "T05",
+   "U01",
+   "U02",
+   "U03",
+   "U04",
+   "U05",
+   "U06"
+  ],
+  "n": 30,
+  "v1": {
+   "correctness": 2.7,
+   "faithfulness": null
+  },
+  "v2": {
+   "correctness": 4.7,
+   "faithfulness": 4.893
+  },
+  "v3": {
+   "correctness": 4.767,
+   "faithfulness": 4.889
+  }
+ },
+ "coverage": {
+  "v1": {
+   "runs": 30,
+   "graded": 30,
+   "missing_runs": []
+  },
+  "v2": {
+   "runs": 30,
+   "graded": 30,
+   "missing_runs": []
+  },
+  "v3": {
+   "runs": 30,
+   "graded": 30,
+   "missing_runs": []
+  }
+ },
+ "retriever_only": {
+  "recall@1": 0.895,
+  "recall@3": 0.947,
+  "recall@5": 1.0,
+  "n": 19
+ },
+ "model": "claude-haiku-5-5",
+ "judge_model": "claude-haiku-5-5",
+ "top_k": 5,
+ "n_questions": 30,
+ "types": {
+  "docs": 14,
+  "tool": 5,
+  "both": 5,
+  "unanswerable": 6
+ }
+}

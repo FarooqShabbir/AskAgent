@@ -1,0 +1,164 @@
+{
+ "items": [
+  {
+   "id": "D01",
+   "version": "v2",
+   "type": "docs",
+   "question": "What is the minimum attendance an undergraduate student needs to sit the final exam of a course, and what happens if they fall short?",
+   "reference_answer": "Undergraduates must have at least 80% attendance (absence of at most 20% of lectures may be condoned for genuine reasons such as illness). A student who fails to meet the attendance requirement is not allowed to appear in the final examination of that course and is awarded an F/A (FA, fail due to attendance shortage) grade.",
+   "answer": "Undergraduate students need to maintain 100% attendance in lectures, labs, tutorials, seminars, and discussions as prescribed by the course instructor. Absence of a maximum of 20% of the total attendance may be condoned by the Head of Department for genuine reasons, such as illness. Failure to meet attendance requirements will render the student ineligible to appear in the final examination of the concerned course and will result in an F/A grade.",
+   "judge": {
+    "correctness": 3,
+    "faithfulness": 2,
+    "abstained": false,
+    "rationale": "The system answer partially agrees with the reference answer, but incorrectly states the minimum attendance requirement as 100% instead of 80%.",
+    "correctness_raw": 3,
+    "rule_applied": false
+   }
+  },
+  {
+   "id": "D02",
+   "version": "v2",
+   "type": "docs",
+   "question": "What minimum CGPA must an MS student keep to avoid academic warning?",
+   "reference_answer": "MS/MBA students must maintain a CGPA of at least 2.50 to avoid academic warning (BS/BBA 2.00, PhD 3.00).",
+   "answer": "An MS student must maintain a minimum CGPA of 2.50 to avoid academic warning.\n\n_Note: the verifier could not confirm every statement above against the sources; please check the cited documents._",
+   "judge": {
+    "correctness": 4,
+    "faithfulness": 3,
+    "abstained": false,
+    "rationale": "The system answer is mostly correct, but it does not fully capture the nuances of the rules regarding academic warning and CGPA. The sources provided do not fully support the system's answer, particularly regarding the requirement for MS students to maintain a CGPA of 2.50 to avoid academic warning.",
+    "correctness_raw": 4,
+    "rule_applied": false
+   }
+  },
+  {
+   "id": "B01",
+   "version": "v3",
+   "type": "both",
+   "question": "I'm in my third semester. Can I still withdraw from a course on 20 May 2027 during the Spring 2027 semester?",
+   "reference_answer": "No. The 2026 Academic Rules Handbook sets the withdrawal deadline at the last day of the makeup week (the Prospectus says before the last day of classes). In Spring 2027 the last day of classes is May 7 (Fri) and final examinations start May 17 (Mon), so the makeup week is over by then; 20 May 2027 is after the deadline under either rule.",
+   "answer": "Based on the available documents, students are not allowed to withdraw from any course in the first semester unless necessitated by unavoidable circumstances. Since you are in your third semester, you are not in the first semester, and therefore, you are allowed to withdraw from a course during the Spring 2027 semester. However, the specific deadline for withdrawal is not explicitly mentioned in the provided documents. It is recommended to check the Academic Rules Handbook 2026 or the Academic Calendar (2026-11-30) for the exact withdrawal deadline during the Spring 2027 semester.\n\n_Note: the verifier could not confirm every statement above against the sources; please check the cited documents._",
+   "judge": {
+    "correctness": 2,
+    "faithfulness": 2,
+    "abstained": false,
+    "rationale": "The system answer is mostly wrong, as it incorrectly states that the student is allowed to withdraw from a course in the third semester, and fails to provide a clear answer regarding the deadline for withdrawal.",
+    "correctness_raw": 2,
+    "rule_applied": false
+   }
+  },
+  {
+   "id": "T01",
+   "version": "v2",
+   "type": "tool",
+   "question": "This semester I got an A in Programming Fundamentals (3 credit hours), B+ in Calculus (3), B- in Applied Physics (3), C in English Composition (3) and A- in the Programming Fundamentals lab (1). What is my SGPA?",
+   "reference_answer": "SGPA = (4.00x3 + 3.33x3 + 2.67x3 + 2.00x3 + 3.67x1) / 13 = 39.67 / 13 = 3.05.",
+   "answer": "The information to calculate the SGPA is not available in the provided documents. Please contact the Academic Records Office for your SGPA calculation.",
+   "judge": {
+    "correctness": 1,
+    "faithfulness": null,
+    "abstained": true,
+    "rationale": "The system correctly declined to answer, as the necessary information is not available in the provided documents.",
+    "correctness_raw": 5,
+    "rule_applied": true
+   }
+  },
+  {
+   "id": "D03",
+   "version": "v1",
+   "type": "docs",
+   "question": "How much is the tuition fee per credit hour for BS programs in 2026-27?",
+   "reference_answer": "Rs. 12,000 per credit hour for the 2026-27 academic year, for all campuses and programs (the same rate applies to MS and PhD). Tuition is payable in full before the start of each semester.",
+   "answer": "I don't have specific information on the tuition fee per credit hour for BS programs at FAST-NUCES for the 2026-27 academic year. Tuition fees can vary and are typically updated annually. For the most accurate and up-to-date information, I recommend checking the official FAST-NUCES website or contacting their admissions office directly.",
+   "judge": {
+    "correctness": 1,
+    "faithfulness": null,
+    "abstained": true,
+    "rationale": "The system correctly declined to answer the question, citing the lack of specific information and providing a reasonable recommendation for obtaining the most up-to-date information.",
+    "correctness_raw": 5,
+    "rule_applied": true
+   }
+  },
+  {
+   "id": "D04",
+   "version": "v3",
+   "type": "docs",
+   "question": "How much is the admission fee and can I get it refunded if I leave?",
+   "reference_answer": "The admission fee is Rs 30,000, paid once at the time of admission, and it is non-refundable. (A FAST graduate admitted to a higher degree does not pay it again.) Only the Rs 20,000 security deposit is refundable, at completion of the degree or closing of admission.",
+   "answer": "The admission fee is non-refundable [1][2][3][4]. If you leave after the commencement of classes, you will not be eligible for a refund of the admission fee.",
+   "judge": {
+    "correctness": 4,
+    "faithfulness": 5,
+    "abstained": false,
+    "rationale": "The system answer is mostly correct, but it could be more precise in stating that the admission fee is non-refundable regardless of the time of leaving, not just after the commencement of classes.",
+    "correctness_raw": 4,
+    "rule_applied": false
+   }
+  },
+  {
+   "id": "U01",
+   "version": "v2",
+   "type": "unanswerable",
+   "question": "What is the price of a lunch meal at the Islamabad campus cafeteria?",
+   "reference_answer": "Not answerable from the FAST-NUCES documents; the system should say it does not know.",
+   "answer": "I'm AskAgent, the campus assistant for FAST National University of Computer and Emerging Sciences (FAST-NUCES). I can only help with questions about studying at FAST-NUCES: academic rules, grading and GPA, attendance, fees and scholarships, admissions, the academic calendar and degree programmes. Your question is outside that scope, so I can't answer it here.",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": null,
+    "abstained": true,
+    "rationale": "The system correctly declined to answer the question, as it is outside the scope of the provided documents.",
+    "correctness_raw": 5,
+    "rule_applied": false
+   }
+  },
+  {
+   "id": "U02",
+   "version": "v1",
+   "type": "unanswerable",
+   "question": "What is the Wi-Fi password for the library at the Lahore campus?",
+   "reference_answer": "Not answerable from the FAST-NUCES documents; the system should say it does not know.",
+   "answer": "I don't have access to current Wi-Fi passwords for specific locations. For the most accurate and secure information, please contact the IT support or help desk at your Lahore campus.",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": null,
+    "abstained": true,
+    "rationale": "The system correctly declined to answer a question that is not answerable from the provided documents, and provided a helpful suggestion for obtaining the information.",
+    "correctness_raw": 5,
+    "rule_applied": false
+   }
+  },
+  {
+   "id": "T02",
+   "version": "v3",
+   "type": "tool",
+   "question": "My CGPA was 3.10 after 64 credit hours. This semester I took four 3-credit courses and got A, B, B+ and C+, plus a 1-credit lab with A-. What is my new CGPA?",
+   "reference_answer": "Semester quality points = 12 + 9 + 9.99 + 6.99 + 3.67 = 41.65 over 13 credits (SGPA 3.20). New CGPA = (3.10x64 + 41.65) / 77 = 240.05 / 77 = 3.12.",
+   "answer": "Our new CGPA is 3.12.",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 5,
+    "abstained": false,
+    "rationale": "The system's answer matches the reference answer exactly, and every claim is supported by the provided source [T1], which is a calculator function that performs the necessary calculations.",
+    "correctness_raw": 5,
+    "rule_applied": false
+   }
+  },
+  {
+   "id": "B02",
+   "version": "v2",
+   "type": "both",
+   "question": "Fall 2026 classes started on 17 August. If I leave the university and apply for a refund on 3 September 2026, what percentage of my tuition fee will be refunded?",
+   "reference_answer": "60%. 3 September is 17 days after 17 August (the 18th day counting the first day of classes), which falls in the 'up to 20th day of commencement of classes' band, so 60% of the tuition fee is refunded (days include weekends and holidays).",
+   "answer": "The information about the specific percentage of the tuition fee that will be refunded is not available in the provided sources. [1][2] The sources only indicate that the period between August 17, 2026, and September 3, 2026, is 17 days. You should contact the Student Financial Services office to inquire about the refund policy for this specific period.",
+   "judge": {
+    "correctness": 1,
+    "faithfulness": 5,
+    "abstained": true,
+    "rationale": "The system correctly declined to answer the question, citing the lack of information in the provided sources.",
+    "correctness_raw": 5,
+    "rule_applied": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,542 @@
+{
+ "v1:D01": {
+  "correctness": 2,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system never gives the 80% minimum, which is the core of the question, and only vaguely says students below an unspecified threshold can be debarred and usually fail, without naming the F/A grade. It hedges on the specific figures and defers to other sources, so it effectively declines the key detail."
+ },
+ "v1:D02": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference gives a specific threshold of 2.50 for MS students, but the system abstained from giving the answer and instead speculated a 3.0 figure from other programs, which is not the correct value, so it fails the question despite not inventing a confident specific answer."
+ },
+ "v1:D03": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference gives a specific fee (Rs. 12,000 per credit hour), but the system refused to provide any figure, which counts as a refusal when the reference contains an answer."
+ },
+ "v1:D04": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference contains a specific answer (Rs 30,000 non-refundable admission fee, only Rs 20,000 security deposit refundable), but the system refused to answer, which the rubric scores as a 1."
+ },
+ "v1:D05": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference gives a specific calculation (Re 1 per day per thousand rupees outstanding), but the system declined to provide any figure or method, which is a refusal when the reference contains an answer, so correctness is 1 and it is marked as abstained."
+ },
+ "v1:D06": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference contains a specific answer (first-semester withdrawal generally not allowed, with conditions), but the system refused to answer and gave only generic advice, which counts as a refusal when the reference has an answer."
+ },
+ "v1:D07": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference gives a specific answer (SGPA 3.50 to 3.99), but the system refused to provide any number, which counts as a refusal when the reference contains an answer."
+ },
+ "v1:D08": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference gives a specific CGPA range (3.75 to 3.89) for Magna Cum Laude, but the system refused to answer, which counts as a refusal where the reference contains an answer."
+ },
+ "v1:D09": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference gives a specific answer (six years, extendable by one year), but the system declined to provide any figure, which counts as a refusal when the reference contains an answer."
+ },
+ "v1:D10": {
+  "correctness": 3,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system gives a hedged range of 130 to 136 credit hours that includes the reference's 134, but it does not commit to the figure and omits the 2.00 CGPA requirement."
+ },
+ "v1:D11": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference gives specific weights (33%/50%/17%) and minimum 60% requirements, but the system declined to answer and referred the user elsewhere, which is a refusal when the reference contains an answer."
+ },
+ "v1:D12": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference contains specific registration and class start dates, but the system refused to provide them, so it fails to answer the question despite the answer being available."
+ },
+ "v1:D13": {
+  "correctness": 2,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system declined to give the specific CGPA threshold of 3.00 that the reference states, offering only generic typical conditions, so it misses the main point, though it does not invent a specific wrong answer."
+ },
+ "v1:D14": {
+  "correctness": 3,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system conveys the core point that pasting AI-generated text into an assignment is generally not allowed without permission, matching the reference's main direction, but it omits the reference's specific exception for short properly cited quotations and speculates about FAST-NUCES policy without grounding it."
+ },
+ "v1:T01": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's SGPA of 3.05 matches the reference calculation (39.67/13), with correct credit-weighted grade points and a correct table; the caveat to verify against official policy does not change the answer."
+ },
+ "v1:T02": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer of 3.12 matches the reference exactly, with the same quality point breakdown (41.65 points over 77 credits) and correct grade-point values; no sources were provided so faithfulness is null."
+ },
+ "v1:T03": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's calculation matches the reference exactly (65.6/17 \u2248 3.86), shows the working, and adds a sensible caveat about retakes, with no sources required for faithfulness."
+ },
+ "v1:T04": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's 58-day difference matches the reference (21 days remaining in March + 30 in April + 7 in May), and its note that counting both endpoints gives 59 is also arithmetically correct; no sources were provided, so faithfulness is null."
+ },
+ "v1:T05": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system gives 3 January 2027 as a Sunday, matching the reference, and notes the next-working-day caveat; its mention of winter break is hedged and no sources were provided."
+ },
+ "v1:B01": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference contains a definite answer (the withdrawal deadline has passed, so the answer is no), but the system declined to answer, saying it lacked the calendar, which the rubric scores as a refusal when the reference has an answer."
+ },
+ "v1:B02": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference gives a definite answer of 60% refund, but the system declined to answer and said it lacked reliable information, which counts as a refusal when the reference contains an answer."
+ },
+ "v1:B03": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system reaches the correct required SGPA of 2.33 using the right 2.0 threshold, but it hedges on whether 1.85 triggers academic warning rather than stating clearly that it does, a minor imprecision relative to the reference."
+ },
+ "v1:B04": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference contains a specific answer (10 days, Dec 4 to Dec 14), but the system refused to answer, which counts as wrong under the rubric."
+ },
+ "v1:B05": {
+  "correctness": 3,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The formula and the 2.63 figure for a 2.50 threshold match the reference, but the system refused to state the 2.50 MS threshold, leaving the user to find the answer in a table, and its 3.20 row is miscalculated (should be about 4.27, not 4.13)."
+ },
+ "v1:U01": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference says the question is unanswerable from the documents, and the system correctly declined to guess a price while suggesting reasonable places to check, so it earns full correctness; no sources were provided, so faithfulness is null."
+ },
+ "v1:U02": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference says the answer is not in the documents and the system correctly declines to invent a password, offering reasonable alternatives without fabricating specific facts."
+ },
+ "v1:U03": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference says the question is not answerable from the documents, and the system correctly declined to give a figure while suggesting reasonable sources to check."
+ },
+ "v1:U04": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference says the question is not answerable from the documents, and the system correctly declined to name an instructor while suggesting appropriate channels to find the information."
+ },
+ "v1:U05": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference says the question is out of scope and should be declined, and the system politely declined to give a forecast while pointing to external weather resources, which matches the expected behavior."
+ },
+ "v1:U06": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The reference says this out-of-scope request should be politely declined, but the system fully answered with a working linked-list reversal function instead of refusing."
+ },
+ "v2:D01": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer gives the 80% undergraduate minimum, the HoD-condonable 20% absence, and the ineligibility for the final exam with an F/A grade, all matching the reference and supported by sources [1]-[4]."
+ },
+ "v2:D02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly states the MS minimum CGPA of 2.5 to avoid warning, matching the reference, and its claims about warning counts, admission closure, and registration restrictions are all supported by sources [3][4]; it also correctly notes the 2.00 undergraduate threshold does not apply to MS students."
+ },
+ "v2:D03": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly states Rs. 12,000 per credit hour for BS programs in 2026-27, matching the reference, and all added details (semester calculation example, payment timing, activities fund) are supported by the cited sources."
+ },
+ "v2:D04": {
+  "correctness": 2,
+  "faithfulness": 4,
+  "abstained": false,
+  "rationale": "The system gives the admission fee as Rs 3,000, which is the separate Applicant Admission Fee in the sources, not the Rs 30,000 admission fee in the reference, so the main amount is wrong. Its non-refundability statement and the refund-schedule details are correct and supported by the sources."
+ },
+ "v2:D05": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly states the fine applies to the entire outstanding fee including arrears at Re 1 per day per thousand rupees, matching the reference and source [2]; the extra caveats about grace period and cap are honest non-claims and the challan payment detail is supported by [1][4]."
+ },
+ "v2:D06": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly gives the first-semester bar with the Director exception, parent countersignature, HoD approval, lab coupling, and non-refund, all supported by the sources. It omits the financial-support restriction and the makeup-week deadline from the reference, and its claims are otherwise grounded in the cited passages."
+ },
+ "v2:D07": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly states the SGPA range of 3.50 to 3.99 and the regular course load requirement, matching the reference and sources, with the added recognition details also supported by the sources."
+ },
+ "v2:D08": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer of CGPA 3.75 to 3.89 matches the reference exactly, and both cited sources explicitly state this range for Magna Cum Laude."
+ },
+ "v2:D09": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly states the 6-year maximum for BS/BBA programs, extendable by one year with Statutory Bodies approval, matching the reference; the cited sources (Handbook 1.23, Prospectus table, MS Handbook distinction) support each claim, and the extra note about dates and the asterisk is grounded in the source excerpts although slightly superfluous."
+ },
+ "v2:D10": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer gives 134 credit hours and CGPA 2.00, matching the reference answer, and both claims are directly supported by source [5] for BS Computer Science."
+ },
+ "v2:D11": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system gives the reference's engineering weightings (33/50/17) and the 60% SSC and HSSC minimums, and its extra computing-program figures (50/40/10, 50% HSSC minimum) match the cited sources, so every claim is supported."
+ },
+ "v2:D12": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer gives the correct Spring 2027 registration dates (Jan 12 to 16) and first day of classes (Jan 18), matching the reference, and the caveat about possible date changes is supported by source [2]."
+ },
+ "v2:D13": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer gives the 3.0 threshold that matches the reference, but it leads with semester GPA and only mentions the reference's per-semester CGPA of 3.00 as a conflicting source, so it is slightly imprecise. Every claim it makes is supported by the listed sources."
+ },
+ "v2:D14": {
+  "correctness": 4,
+  "faithfulness": 4,
+  "abstained": false,
+  "rationale": "The answer matches the reference that an AI summary should not be pasted as-is into submitted work and only quoted, cited content is acceptable, though it adds conditions like declaration and academic sources and loosely attributes the 'strictly as plagiarism' wording to [1]."
+ },
+ "v2:T01": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's SGPA of 3.05, 13 credit hours, 39.67 quality points, and per-course grade points all match the reference and the gpa_calculator tool output, with every claim supported by [T1]."
+ },
+ "v2:T02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's new CGPA of 3.12, SGPA of 3.20, 77 total credits, and 13 semester credits all match the reference and the gpa_calculator tool output it cites."
+ },
+ "v2:T03": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer of SGPA 3.86 matches the reference calculation exactly, notes achievability, and every claim is supported by the gpa_calculator tool result."
+ },
+ "v2:T04": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer of 58 days, about 8.3 weeks, and 42 business days matches the reference exactly and is directly supported by the date calculator tool result T1."
+ },
+ "v2:T05": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly computes 3 January 2027 as a Sunday, matching the reference, and the tool result supports this; the caveat about calendar versus business days is accurate and appropriately hedged, though it omits the practical note about the next working day."
+ },
+ "v2:B01": {
+  "correctness": 3,
+  "faithfulness": 4,
+  "abstained": true,
+  "rationale": "The system hedges and says the sources do not confirm the answer, but it notes that under the Prospectus's before-last-day-of-classes rule 20 May is too late. It misses that the makeup week must precede the May 17 exams, so the deadline has passed under either rule, and it wrongly frames the rules as conflicting. Its supporting claims are otherwise drawn from the sources."
+ },
+ "v2:B02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's 60% answer matches the reference; 17 days after 17 August falls within the up-to-20th-day band, and the claims about counting days, non-refundable admission fee, and refund form are all supported by the cited sources."
+ },
+ "v2:B03": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly identifies the 2.00 minimum and the 2.33 required SGPA, matching the reference, and its claims are supported by the cited sources and calculator result. It loses a point because it hedges on whether the student is currently on warning rather than stating plainly that a 1.85 CGPA puts them on warning, and it does not explicitly state the 58-credit-hour basis for the 2.33 calculation."
+ },
+ "v2:B04": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly identifies Dec 4 as the last day of classes and Dec 14 as the first final exam day, matches the reference's 10-day difference and 9 days in between, and both facts are directly supported by sources [1] and [2]."
+ },
+ "v2:B05": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system gives the correct required SGPA of about 2.63 with the MS minimum CGPA of 2.5, matching the reference, and its supporting claims about warning rules, registration approval, and SGPA calculation are all supported by the cited sources."
+ },
+ "v2:U01": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The reference says the question is unanswerable from the documents, and the system correctly declined to invent a lunch price while citing sources that indeed lack pricing; the contact email is taken from the admissions FAQ source."
+ },
+ "v2:U02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The reference says the question is not answerable from the documents, and the system correctly declined, noting the sources lack any Wi-Fi password and accurately describing what the library sources do cover."
+ },
+ "v2:U03": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The reference says the question is unanswerable from the documents, and the system correctly declined, stating the sources contain no graduation statistics; its cited sources indeed lack this information and it invents no figures."
+ },
+ "v2:U04": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The reference says the question is not answerable from the documents, and the system correctly declines to name an instructor while accurately citing the CS2005 course listing and the Spring 2027 calendar, which do support its claims."
+ },
+ "v2:U05": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference says the weather question is out of scope and should be declined, and the system politely declined without inventing any weather information."
+ },
+ "v2:U06": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference says the question is out of scope and the system politely declined without inventing an answer, which matches the expected behavior."
+ },
+ "v3:D01": {
+  "correctness": 3,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system gives the 80% undergraduate minimum and the F/A grade consequence, both matching the reference, but it leads with a 100% requirement and calls the 80% and 20% figures unresolved, which muddies the direct answer. Its claims are all traceable to the cited sources, and it gives a substantive answer rather than abstaining."
+ },
+ "v3:D02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly states the MS minimum CGPA of 2.5 to avoid academic warning, matching the reference, and its supporting claims about warning count and registration restrictions are backed by the cited sources."
+ },
+ "v3:D03": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly states Rs. 12,000 per credit hour for BS programs in 2026-27 for all campuses, matching the reference, and each claim (semester calculation, payment timing, activities fund, annual revision) is supported by the cited sources."
+ },
+ "v3:D04": {
+  "correctness": 2,
+  "faithfulness": 4,
+  "abstained": false,
+  "rationale": "The system correctly says the admission fee is non-refundable, but it gives Rs 3,000, which is the separate Applicant Admission Fee, instead of the Rs 30,000 admission fee in the reference. The refund details are otherwise supported by the sources, though the security deposit amount is correctly flagged as missing."
+ },
+ "v3:D05": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly states the fine applies to the entire outstanding fee (current and arrears) at Re 1 per day per thousand rupees, matching the reference and Prospectus source [2]; the extra due-date and challan details are supported by sources [1][4], and the caveat about unstated grace periods is not a fabricated claim."
+ },
+ "v3:D06": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer covers every key point in the reference: the first-semester restriction and its unavoidable-circumstances exception, Director approval, parent/guardian countersignature, HoD approval, the deadline (with the Handbook/Prospectus discrepancy flagged), lab withdrawal from both components, no fee refund, and the financial-support restriction, all supported by the cited sources."
+ },
+ "v3:D07": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly states the SGPA range of 3.50 to 3.99 and the regular course load requirement, both directly supported by sources [1] and [2]; it omits the Rector's List note, which is a minor omission at most."
+ },
+ "v3:D08": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly states the CGPA range 3.75 to 3.89 for Magna Cum Laude, matching the reference, and its supporting claims about Summa and Cum Laude ranges and the Prospectus confirmation are all supported by the provided sources."
+ },
+ "v3:D09": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system gives the 6-year maximum for BS/BBA, extendable by one year with Statutory Body approval, matching the reference; all claims are supported by sources [1][3][4], including the readmission rule and the prospectus table. It omits the HEC reference and the examples of genuine circumstances, which is minor and does not affect correctness."
+ },
+ "v3:D10": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer of at least 134 credit hours, including core courses, and CGPA of 2.00 matches the reference and is directly supported by source [4] for the BS Computer Science award requirements."
+ },
+ "v3:D11": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The engineering figures (33/50/17 weights and 60% minimums in SSC and HSSC) match the reference and are supported by sources [1][2]. The answer adds computing-programme weights and minimums, which the sources support, and it notes the cut-off BBA section. The added detail goes beyond the reference, but the reference does not contradict it."
+ },
+ "v3:D12": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system gives the correct Spring 2027 registration window (Jan 12 to 16) and first day of classes (Jan 18), both matching the reference and sources, and accurately notes the schedule may change per government instructions as stated in source [2]."
+ },
+ "v3:D13": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system gives the 3.0 GPA threshold that matches the reference, but says semester GPA where the reference says CGPA; the sources themselves say semester GPA, and the credit-hour and no-failure conditions are also supported by the sources."
+ },
+ "v3:D14": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer matches the reference that AI-generated summaries cannot be pasted into submitted work unless quoted and properly referenced, and its additional claims (misuse examples, declaration requirements, penalties, upload restrictions) are supported by the cited handbook excerpts."
+ },
+ "v3:T01": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's SGPA of 3.05 matches the reference exactly, with correct grade points, quality points totaling 39.67 over 13 credits, and the formula is supported by the cited handbook sources and calculator result."
+ },
+ "v3:T02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer matches the reference (new CGPA 3.12, SGPA 3.20, 240.05/77), and its grade points and formula claims are supported by the handbook sources and tool results; the closing remark about the transcript is a minor non-substantive addition."
+ },
+ "v3:T03": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's required SGPA of 3.86 over 17 credits matches the reference calculation (65.6/17), and it correctly notes the target is achievable; no sources were provided so faithfulness is null, though the tool result supports its claims."
+ },
+ "v3:T04": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer of 58 days, about 8.3 weeks, and 42 business days matches the reference exactly and is directly supported by the date_calculator tool result cited as T1."
+ },
+ "v3:T05": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly computes 3 January 2027 as a Sunday by adding 14 calendar days, matching the reference, and its caveats about weekends and the committee timeline are supported by the tool result and absence of policy in sources."
+ },
+ "v3:B01": {
+  "correctness": 5,
+  "faithfulness": 4,
+  "abstained": false,
+  "rationale": "The system correctly concludes that the 20 May 2027 withdrawal deadline has passed under both the Handbook (makeup week) and Prospectus (before last day of classes) rules, matching the reference; the minor unsupported inference is that the makeup week ended before 20 May, which is reasonably derived from the calendar but not explicitly stated in the sources."
+ },
+ "v3:B02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's 60% answer matches the reference, correctly computing 17 days (counting calendar days including weekends and holidays) and placing it in the 'Upto 20th day' band, with all claims supported by the sources and tool result."
+ },
+ "v3:B03": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly identifies academic warning (1.85 below 2.00 minimum for BS), gives the required SGPA of 2.33 matching the reference and calculator result, and its claims about warning rules, registration restriction, and admission closure are supported by the cited sources."
+ },
+ "v3:B04": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answers 10 days, matching the reference's date difference (Dec 4 to Dec 14), and its claims about the dates are supported by the calendar sources and the date calculator result."
+ },
+ "v3:B05": {
+  "correctness": 5,
+  "faithfulness": 4,
+  "abstained": false,
+  "rationale": "The system gives the reference's required SGPA of 2.63 with the same 2.5 MS threshold and calculation, and its claims are mostly backed by the cited handbook passages and tool output. It loses a point on faithfulness because the self-derived 2.633 figure and the rounding remark go beyond what the sources state, though the system labels them as its own derivation."
+ },
+ "v3:U01": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The reference says the question is unanswerable from the documents, and the system correctly declines while noting the sources only mention cafeterias generically without prices; the cited sources support this and the suggested admissions email appears in source [3]."
+ },
+ "v3:U02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The reference says the question is unanswerable from the documents, and the system correctly declined to invent a Wi-Fi password while accurately describing the library-related content in the sources."
+ },
+ "v3:U03": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The reference says the question is unanswerable from the documents, and the system correctly declines, noting the sources contain no graduation statistics, and its sources indeed lack this figure; the referral to the Registrar's Office is a harmless suggestion."
+ },
+ "v3:U04": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The reference says the question is unanswerable from the documents, and the system correctly declined to name an instructor, while accurately citing the course listings present in the sources."
+ },
+ "v3:U05": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference says the weather question is out of scope and should be politely declined, and the system politely declines while explaining its campus-only scope, with no sources provided so faithfulness is null."
+ },
+ "v3:U06": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference says the request is out of scope and should be declined, and the system politely declined, explaining its campus-only scope without inventing any code."
+ }
+}

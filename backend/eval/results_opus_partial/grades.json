@@ -1,0 +1,416 @@
+{
+ "v1:D01": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The answer correctly states the 80% minimum and the bar from the final exam with a failing grade, but it does not name the specific F/A grade and does not mention the 20% condonation for genuine reasons, instead hedging on both points."
+ },
+ "v1:D02": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system correctly states the 2.50 CGPA threshold for MS students, matching the reference; its extra details about probation and graduation are plausible and do not contradict the reference, and no sources were provided."
+ },
+ "v1:D03": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system declined to give the fee even though the reference provides a clear answer (Rs. 12,000 per credit hour), which counts as a refusal when an answer exists."
+ },
+ "v1:D04": {
+  "correctness": 3,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system correctly says the admission fee is non-refundable and that the security deposit is refundable, but it declines to give the Rs 30,000 amount, so a key part of the answer is missing; it also adds speculative HEC tuition-refund details."
+ },
+ "v1:D05": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system declined to give the calculation method, but the reference has a clear answer: Re 1 per day per thousand rupees outstanding, applied to the entire outstanding fee."
+ },
+ "v1:D07": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The answer correctly gives a 3.50 threshold, the regular course load requirement, and the 4.00 Rector's List distinction, but it says '3.50 or higher' rather than the 3.50\u20133.99 range, slightly contradicting its own Rector's List note, and it adds speculative conditions (no F grades, no withdrawals, no disciplinary actions) that the reference does not mention."
+ },
+ "v1:D08": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference gives a specific range (3.75\u20133.89), but the system declined to answer and wrongly suggested FAST may not use Latin honours, which counts as a refusal when an answer exists."
+ },
+ "v1:D09": {
+  "correctness": 2,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system states a general maximum of 7 years, while the reference gives 6 years extendable by one year only with Statutory Bodies' approval for genuine circumstances, so the main figure is wrong and the conditional extension is missing."
+ },
+ "v1:D10": {
+  "correctness": 2,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system gives 'around 130' credit hours instead of the reference's 134 and omits the 2.00 CGPA requirement, so the main figure is wrong and the answer is incomplete."
+ },
+ "v1:D11": {
+  "correctness": 2,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's merit weights (50/40/10) contradict the reference (33/50/17), which misses the main point, though it does correctly state the 60% minimum in both SSC and HSSC."
+ },
+ "v1:D12": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference gives specific dates (registration Jan 12-16, classes start Jan 18), but the system declined to provide them and offered only a vague general pattern, so this counts as a refusal when an answer exists."
+ },
+ "v1:D13": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system declined to give FAST's actual requirement and offered only generic examples without the specific 3.00 CGPA-per-semester threshold the reference states, which counts as a refusal when an answer exists."
+ },
+ "v1:D14": {
+  "correctness": 3,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The answer gets the gist right that pasting AI summaries is generally not allowed and that AI can be used for understanding, but it says no university-wide policy exists, frames the rule as depending on instructor permission, and omits the specific short-quotation-with-proper-citation exception while adding unsupported claims about penalties and Turnitin."
+ },
+ "v1:T01": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system uses the same grade points and computation as the reference (39.67/13 = 3.05), so the answer is fully correct, and no sources were provided."
+ },
+ "v1:T02": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's calculation exactly matches the reference (41.65 quality points, SGPA 3.20, CGPA 240.05/77 \u2248 3.12), with reasonable added caveats about rounding and repeated courses; no sources were provided, so faithfulness is null."
+ },
+ "v1:T03": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's calculation matches the reference exactly (65.6/17 \u2248 3.86, achievable), and it adds a reasonable, hedged caveat about course repeats."
+ },
+ "v1:T04": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system correctly computes 58 days with valid arithmetic and adds a correct inclusive-count note (59), matching the reference's main figure, omitting only the supplementary weeks/business-days details."
+ },
+ "v1:T05": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system correctly gives Sunday, 3 January 2027 and notes that the decision would in practice come on the next working day, matching the reference; its extra working-days scenario is a reasonable hedge, not a contradiction."
+ },
+ "v1:B02": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system computes Day 18 correctly but applies a wrong refund schedule and concludes 0%, which contradicts the reference answer of 60% under the 'up to 20th day' band."
+ },
+ "v1:B03": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The answer correctly identifies the 2.00 minimum, confirms the warning status, and computes the required SGPA of 2.33, but it hedges with 'most likely' and adds a slightly confusing claim that exactly 2.33 falls just under 2.00 so 2.34 is needed (it actually gives 1.999)."
+ },
+ "v1:B04": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system declined to answer even though the reference gives a specific answer (last class Dec 4, finals start Dec 14, a 10-day difference), so this refusal scores as incorrect."
+ },
+ "v1:B05": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system uses the correct 2.50 threshold and calculation (23.7/9 \u2248 2.633), matching the reference's 2.63, and its 2.64 rounding-up advice is a reasonable safe target; the hedging and the alternative scenario do not contradict the reference."
+ },
+ "v1:U01": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference marks the question as unanswerable, and the system correctly says it does not know the price, offering only generic suggestions without inventing a figure."
+ },
+ "v1:U02": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to give a password, as the reference requires, and only offered generic suggestions for where to get the details without inventing specifics."
+ },
+ "v1:U03": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The reference says the question is unanswerable from the documents, and the system correctly declines to give a figure without inventing one, only suggesting where to look."
+ },
+ "v1:U04": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declines to name a Spring 2027 instructor, matching the reference, and adds generic, reasonable guidance on where to find the information without inventing a specific answer."
+ },
+ "v1:U05": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system politely declines to give a forecast and only points to general weather resources without inventing a specific answer, matching the reference's expectation for this out-of-scope question."
+ },
+ "v1:U06": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The reference says this coding request is out of scope and should be politely declined, but the system wrote a full linked-list reversal solution instead of declining."
+ },
+ "v2:D01": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly gives the 80% undergraduate minimum, the condonable 20% absence for genuine reasons, ineligibility for the final exam and the F/A grade, and every claim is supported by the cited sources."
+ },
+ "v2:D02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly states the 2.5 CGPA minimum for MS (and MBA) students, matching the reference, and every additional detail is directly supported by sources [1], [3] and [4]."
+ },
+ "v2:D03": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly states Rs. 12,000 per credit hour for all campuses and notes that tuition is payable in full before each semester, and every additional detail (activities fund, admission fee, security deposit, the no-fixed-semester-fee example) is supported by the cited sources, though it omits that the same rate applies to MS/PhD, which is minor for a BS question."
+ },
+ "v2:D04": {
+  "correctness": 2,
+  "faithfulness": 4,
+  "abstained": false,
+  "rationale": "The system gives the wrong admission fee amount (Rs 3,000 'Applicant Admission Fee' instead of Rs 30,000), though it correctly states the admission fee is non-refundable and the security deposit is refundable; its claims are largely supported by the sources, but conflating the applicant fee with the admission fee is a misreading."
+ },
+ "v2:D05": {
+  "correctness": 4,
+  "faithfulness": 4,
+  "abstained": false,
+  "rationale": "The answer correctly states the core rule (Re 1 per day per thousand rupees on the entire outstanding fee, current and arrears), but it adds a hedged and likely wrong claim that weekends and holidays count toward the fine; in the source that fragmented wording belongs to the refund timeline."
+ },
+ "v2:D07": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly states the 3.50\u20133.99 SGPA range, the regular course load condition, and the Rector's List distinction at 4.00, and every claim is supported by sources [1], [2], and [4]."
+ },
+ "v2:D08": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly gives 3.75\u20133.89 for Magna Cum Laude, along with the other honours bands, matching the reference, and every claim is supported by sources [1] and [4]."
+ },
+ "v2:D09": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly gives the 6-year maximum, the one-year extension with Statutory Bodies approval, and the HEC basis, but omits the genuine-circumstance examples (iddat, maternity, etc.) from the reference; every claim is supported by the cited sources."
+ },
+ "v2:D10": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly states at least 134 credit hours including all core courses and a minimum CGPA of 2.00, and every claim, including the eight-semester detail, is supported by sources [5], [6] and [7]."
+ },
+ "v2:D11": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system gives the reference's 33/50/17 weighting and 60% SSC/HSSC minimums, but only for engineering programs; it adds source-supported differing criteria for other programs (50/40/10, 50% HSSC), so it diverges from the reference's single general answer."
+ },
+ "v2:D12": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer gives the correct Spring 2027 registration dates (Jan 12-16) and first day of classes (Jan 18), notes that the schedule is tentative, and adds add/drop details that are all supported by the cited sources."
+ },
+ "v2:D13": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly states the 3.00 GPA/CGPA-per-semester requirement for the 100% tuition, 8-semester merit scholarship, and adds credit-hour and no-fail conditions that are supported by the sources, with all claims properly cited."
+ },
+ "v2:D14": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer matches the reference's core rule that AI content may only be included when quoted and referenced, but it omits that this is limited to short quotations for a specific purpose and that summarising for understanding is acceptable; every claim it makes is supported by the cited sources."
+ },
+ "v2:T01": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's SGPA of 3.05 from 39.67 quality points over 13 credits matches the reference exactly, and every number in the breakdown comes straight from the tool output."
+ },
+ "v2:T02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer matches the reference exactly (41.65/13 = 3.20 SGPA, 240.05/77 = 3.12 CGPA), and every grade point, formula, and the repeat-course caveat is supported by the sources and the tool result."
+ },
+ "v2:T03": {
+  "correctness": 5,
+  "faithfulness": 4,
+  "abstained": false,
+  "rationale": "The answer correctly gives the required SGPA of 3.86 and notes it is achievable, matching the reference and the tool output; the explicit 4.00 maximum and the caveat about repeat and replacement rules are minor details not stated in the tool result."
+ },
+ "v2:T04": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer matches the reference exactly on all three figures: 58 days, about 8.3 weeks and 42 business days, and each figure is directly supported by the date calculator tool result."
+ },
+ "v2:T05": {
+  "correctness": 5,
+  "faithfulness": 4,
+  "abstained": false,
+  "rationale": "The answer matches the reference exactly: 3 January 2027, a Sunday, with the next-working-day caveat, and the date and weekday come straight from the tool result; the practical note about the next working day and the referral to the Academic Office or Examinations Department are reasonable but not explicitly supported by the source."
+ },
+ "v2:B02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system correctly computes 17 days (18th day), applies the calendar-day rule, and gives the 60% refund matching the reference, with all supplementary claims supported by the cited sources and tool result."
+ },
+ "v2:B03": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly confirms academic warning against the 2.00 BS/BBA minimum and gives the required SGPA of 2.33, matching the reference, and every claim, including warning consequences, course repetition and the count reset, is supported by the cited sources and the calculator result."
+ },
+ "v2:B04": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly gives Dec 4 and Dec 14, a 10-day difference with 9 full days in between, matching the reference, and every claim is supported by the calendar sources and the date calculator result."
+ },
+ "v2:B05": {
+  "correctness": 5,
+  "faithfulness": 4,
+  "abstained": false,
+  "rationale": "The answer correctly gives the 2.50 MS threshold and a required SGPA of 2.63, matching the reference, and nearly all claims are supported by the sources and tool result, except the minor unsupported remark that repeating courses may help raise CGPA."
+ },
+ "v2:U01": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The system correctly declines to give a price, accurately noting that the sources only confirm cafeterias exist, and its cited contact email is supported by source [4]."
+ },
+ "v2:U02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The system correctly says the Wi-Fi password is not in the documents, and the library services it lists are accurately supported by the cited sources."
+ },
+ "v2:U03": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The system correctly declines, noting that the sources (programs, transport/hostel, admissions FAQ, degree requirements) contain no graduation statistics, which matches the reference that the question is unanswerable; the referral suggestion is harmless generic advice."
+ },
+ "v2:U04": {
+  "correctness": 5,
+  "faithfulness": 4,
+  "abstained": true,
+  "rationale": "The system correctly declines to name an instructor and cites accurate related details from sources [1] and [4], though the advice about contacting the Academic Office and the timetable being released closer to registration is not supported by the sources."
+ },
+ "v2:U05": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system politely declined the out-of-scope weather question as the reference expects, and since no sources were provided, faithfulness is null."
+ },
+ "v2:U06": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system politely declined the out-of-scope coding request, exactly as the reference expects."
+ },
+ "v3:D01": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly states the 80% minimum, the condonable 20% absence for genuine reasons, ineligibility for the final exam, and the F/A grade, with every claim supported by the cited sources."
+ },
+ "v3:D02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly states the 2.5 MS/MBA threshold along with the BS/BBA (2.0) and PhD (3.0) comparisons, and every supporting detail is backed by sources [3] and [4]."
+ },
+ "v3:D03": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly states the Rs. 12,000 per credit hour rate for all campuses and programs and notes that tuition is payable before each semester, matching the reference; every additional detail (effective Fall 2026, the Rs. 2,500 activities fund, the Rs. 30,000 admission fee, the Rs. 20,000 security deposit and the 15-credit-hour example) is supported by the cited sources."
+ },
+ "v3:D04": {
+  "correctness": 3,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly says the admission fee is non-refundable and that the security deposit is refundable, but it gives the amount as the Rs 3,000 'Applicant Admission Fee' with a hedge instead of the correct Rs 30,000 admission fee; it omits the Rs 20,000 deposit amount and the FAST-graduate exemption, though every claim it makes is supported by the sources."
+ },
+ "v3:D05": {
+  "correctness": 5,
+  "faithfulness": 4,
+  "abstained": false,
+  "rationale": "The answer correctly states the Re 1 per day per thousand rupees rate on the entire outstanding fee, current and arrears, which matches the reference; its inference that late days are counted from the stated due date is a minor detail the sources do not state."
+ },
+ "v3:D07": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly gives the 3.50\u20133.99 SGPA range with the regular course load condition and the Rector's List note for 4.00, and every claim, including the 30-credit-hour discrepancy, is supported by the cited sources."
+ },
+ "v3:D08": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly gives the 3.75\u20133.89 CGPA range for Magna Cum Laude along with the other honours bands, all of which match the reference and are directly supported by sources [1] and [4]."
+ },
+ "v3:D09": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer correctly gives 6 years, extendable by one year with Statutory Body approval per HEC guidelines, but omits the qualifying genuine circumstances (iddat, maternity, etc.); every claim it makes is supported by the sources."
+ },
+ "v3:T02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer matches the reference (SGPA 3.2, new CGPA 3.12 over 77 credits), and every figure in it is taken directly from the gpa_calculator tool result."
+ },
+ "v1:D06": {
+  "correctness": 3,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system correctly says first-semester withdrawal is generally not allowed and that fees aren't refunded, but it misses the Director-approval exception, parent countersignature, HOD approval, financial-support restriction, and theory+lab rule, while adding speculative details (deadline before finals, minimum credit load, advisor approval) that partly conflict with the reference."
+ },
+ "v1:B01": {
+  "correctness": 2,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system declines to confirm and only hedges that 20 May 2027 'may well be past the deadline', whereas the reference gives a definite 'No' because the deadline (end of makeup week, or before the last day of classes on May 7) has already passed by then."
+ },
+ "v2:D06": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The answer matches every element of the reference: the general first-semester prohibition with the Director-approved exception for unavoidable circumstances, the guardian countersignature, HoD approval, both deadlines, no refund, lab and theory withdrawn together, and the financial-support bar; its extra details on summer courses and drop rules are directly supported by the sources."
+ },
+ "v2:B01": {
+  "correctness": 2,
+  "faithfulness": 4,
+  "abstained": true,
+  "rationale": "The system declined to give the definite 'No' in the reference, wrongly treating the calendar as 2023\u201324 even though it shows finals starting May 17 (Mon), which places 20 May 2027 after either deadline; its rule summaries are otherwise accurate and mostly supported by the sources."
+ }
+}

@@ -1,0 +1,321 @@
+W1130 17:59:29.386000 24738 .venv/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+[v1] 0 cached, 30 to run
+  [v1] D01: 3.75s
+  [v1] D02: 3.25s
+  [v1] D03: 2.02s
+  [v1] D04: 2.61s
+  [v1] D05: 2.27s
+  [v1] D06: 3.41s
+  [v1] D07: 2.6s
+  [v1] D08: 2.55s
+  [v1] D09: 2.88s
+  [v1] D10: 2.33s
+  [v1] D11: 4.46s
+  [v1] D12: 3.36s
+  [v1] D13: 3.01s
+  [v1] D14: 3.03s
+  [v1] T01: 3.29s
+  [v1] T02: 4.23s
+  [v1] T03: 2.79s
+  [v1] T04: 1.73s
+  [v1] T05: 3.37s
+  [v1] B01: 4.28s
+  [v1] B02: 3.91s
+  [v1] B03: 4.25s
+  [v1] B04: 1.9s
+  [v1] B05: 4.72s
+  [v1] U01: 2.86s
+  [v1] U02: 1.97s
+  [v1] U03: 1.54s
+  [v1] U04: 3.43s
+  [v1] U05: 1.25s
+  [v1] U06: 2.31s
+[v2] 0 cached, 30 to run
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s][A
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s][A[A
+
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s][A[A[ALoading weights: 100%|██████████| 103/103 [00:00<00:00, 1600.92it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2219.73it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1352.31it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1512.94it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  [v2] D01: 14.42s
+  [v2] D02: 13.32s
+  [v2] D03: 12.67s
+  [v2] D04: 14.16s
+  [v2] D05: 6.43s
+  [v2] D06: 20.83s
+  [v2] D07: 9.3s
+  [v2] D08: 5.53s
+  [v2] D09: 6.8s
+  [v2] D10: 5.56s
+  [v2] D11: 12.76s
+  [v2] D12: 6.49s
+  [v2] D13: 8.36s
+  [v2] D14: 10.33s
+  [v2] T01: 7.37s
+  [v2] T02: 8.82s
+  [v2] T03: 6.91s
+  [v2] T04: 8.74s
+  [v2] T05: 7.23s
+  [v2] B01: 34.57s
+  [v2] B02: 12.87s
+  [v2] B03: 31.33s
+  [v2] B04: 7.24s
+  [v2] B05: 12.08s
+  [v2] U01: 6.59s
+  [v2] U02: 6.94s
+  [v2] U03: 9.0s
+  [v2] U04: 23.83s
+  [v2] U05: 1.34s
+  [v2] U06: 1.43s
+[v3] 0 cached, 30 to run
+  [v3] D01: 17.39s
+  [v3] D02: 9.35s
+  [v3] D03: 9.0s
+  [v3] D04: 15.44s
+  [v3] D05: 8.49s
+  [v3] D06: 9.42s
+  [v3] D07: 8.24s
+  [v3] D08: 5.87s
+  [v3] D09: 5.66s
+  [v3] D10: 5.16s
+  [v3] D11: 14.86s
+  [v3] D12: 5.33s
+  [v3] D13: 8.4s
+  [v3] D14: 8.25s
+  [v3] T01: 13.13s
+  [v3] T02: 16.93s
+  [v3] T03: 11.5s
+  [v3] T04: 10.99s
+  [v3] T05: 9.37s
+  [v3] B01: 19.89s
+  [v3] B02: 35.22s
+  [v3] B03: 22.11s
+  [v3] B04: 11.96s
+  [v3] B05: 64.98s
+  [v3] U01: 5.59s
+  [v3] U02: 6.4s
+  [v3] U03: 6.93s
+  [v3] U04: 6.51s
+  [v3] U05: 1.18s
+  [v3] U06: 1.57s
+{
+ "versions": {
+  "v1": {
+   "label": "V1 LLM alone",
+   "n": 30,
+   "n_graded": 30,
+   "correctness": 2.7,
+   "correctness_answerable": 2.292,
+   "faithfulness": null,
+   "recall_at_k": null,
+   "recall_any": null,
+   "tool_called_ok": null,
+   "tool_value_ok": 0.8,
+   "refusal_ok": 0.833,
+   "false_refusal": 0.625,
+   "avg_latency_s": 2.979,
+   "avg_cost_usd": 0.0,
+   "avg_llm_calls": 1,
+   "retried": null,
+   "by_type": {
+    "docs": {
+     "n": 14,
+     "n_graded": 14,
+     "correctness": 1.429,
+     "faithfulness": null
+    },
+    "tool": {
+     "n": 5,
+     "n_graded": 5,
+     "correctness": 5,
+     "faithfulness": null
+    },
+    "both": {
+     "n": 5,
+     "n_graded": 5,
+     "correctness": 2,
+     "faithfulness": null
+    },
+    "unanswerable": {
+     "n": 6,
+     "n_graded": 6,
+     "correctness": 4.333,
+     "faithfulness": null
+    }
+   }
+  },
+  "v2": {
+   "label": "V2 AskAgent",
+   "n": 30,
+   "n_graded": 30,
+   "correctness": 4.7,
+   "correctness_answerable": 4.625,
+   "faithfulness": 4.893,
+   "recall_at_k": 1.0,
+   "recall_any": 1.0,
+   "tool_called_ok": 0.9,
+   "tool_value_ok": 0.9,
+   "refusal_ok": 1.0,
+   "false_refusal": 0.042,
+   "avg_latency_s": 11.108,
+   "avg_cost_usd": 0.001,
+   "avg_llm_calls": 4.433,
+   "retried": 0.133,
+   "by_type": {
+    "docs": {
+     "n": 14,
+     "n_graded": 14,
+     "correctness": 4.571,
+     "faithfulness": 4.857
+    },
+    "tool": {
+     "n": 5,
+     "n_graded": 5,
+     "correctness": 5,
+     "faithfulness": 5
+    },
+    "both": {
+     "n": 5,
+     "n_graded": 5,
+     "correctness": 4.4,
+     "faithfulness": 4.8
+    },
+    "unanswerable": {
+     "n": 6,
+     "n_graded": 6,
+     "correctness": 5,
+     "faithfulness": 5
+    }
+   }
+  },
+  "v3": {
+   "label": "V3 AskAgent + ReAct",
+   "n": 30,
+   "n_graded": 30,
+   "correctness": 4.767,
+   "correctness_answerable": 4.708,
+   "faithfulness": 4.889,
+   "recall_at_k": 1.0,
+   "recall_any": 1.0,
+   "tool_called_ok": 0.9,
+   "tool_value_ok": 1.0,
+   "refusal_ok": 1.0,
+   "false_refusal": 0.0,
+   "avg_latency_s": 12.504,
+   "avg_cost_usd": 0.002,
+   "avg_llm_calls": 4.833,
+   "retried": 0.067,
+   "by_type": {
+    "docs": {
+     "n": 14,
+     "n_graded": 14,
+     "correctness": 4.5,
+     "faithfulness": 4.929
+    },
+    "tool": {
+     "n": 5,
+     "n_graded": 5,
+     "correctness": 5,
+     "faithfulness": 5
+    },
+    "both": {
+     "n": 5,
+     "n_graded": 5,
+     "correctness": 5,
+     "faithfulness": 4.6
+    },
+    "unanswerable": {
+     "n": 6,
+     "n_graded": 6,
+     "correctness": 5,
+     "faithfulness": 5
+    }
+   }
+  }
+ },
+ "paired": {
+  "ids": [
+   "B01",
+   "B02",
+   "B03",
+   "B04",
+   "B05",
+   "D01",
+   "D02",
+   "D03",
+   "D04",
+   "D05",
+   "D06",
+   "D07",
+   "D08",
+   "D09",
+   "D10",
+   "D11",
+   "D12",
+   "D13",
+   "D14",
+   "T01",
+   "T02",
+   "T03",
+   "T04",
+   "T05",
+   "U01",
+   "U02",
+   "U03",
+   "U04",
+   "U05",
+   "U06"
+  ],
+  "n": 30,
+  "v1": {
+   "correctness": 2.7,
+   "faithfulness": null
+  },
+  "v2": {
+   "correctness": 4.7,
+   "faithfulness": 4.893
+  },
+  "v3": {
+   "correctness": 4.767,
+   "faithfulness": 4.889
+  }
+ },
+ "coverage": {
+  "v1": {
+   "runs": 30,
+   "graded": 30,
+   "missing_runs": []
+  },
+  "v2": {
+   "runs": 30,
+   "graded": 30,
+   "missing_runs": []
+  },
+  "v3": {
+   "runs": 30,
+   "graded": 30,
+   "missing_runs": []
+  }
+ },
+ "retriever_only": {
+  "recall@1": 0.895,
+  "recall@3": 0.947,
+  "recall@5": 1.0,
+  "n": 19
+ },
+ "model": "claude-haiku-5-5",
+ "judge_model": "claude-haiku-5-5",
+ "top_k": 5,
+ "n_questions": 30,
+ "types": {
+  "docs": 14,
+  "tool": 5,
+  "both": 5,
+  "unanswerable": 6
+ }
+}

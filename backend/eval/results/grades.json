@@ -1,0 +1,542 @@
+{
+ "v1:D01": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer is mostly correct, but it deviates from the reference answer in the minimum attendance percentage and provides additional, unsubstantiated information about making up missed lectures."
+ },
+ "v1:D02": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer is mostly correct, but it incorrectly states the minimum CGPA as 2.0 instead of 2.50, and provides a vague disclaimer rather than a clear answer."
+ },
+ "v1:D03": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, citing the lack of specific information and providing a reasonable recommendation for obtaining the most up-to-date information."
+ },
+ "v1:D04": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer and referred the user to official sources, demonstrating a correct understanding of its limitations."
+ },
+ "v1:D05": {
+  "correctness": 2,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer is mostly wrong, as it does not mention the specific rate of Re 1 per day for every thousand rupees outstanding, and instead provides a vague and incomplete description of the fine calculation method."
+ },
+ "v1:D06": {
+  "correctness": 2,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer is mostly wrong, as it contradicts the reference answer by stating that first-semester students can withdraw from a course, and provides general information that is not specific to the university's policies."
+ },
+ "v1:D07": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer is mostly correct, but includes an imprecise range (3.5 to 4.0) instead of the precise range given in the reference answer (3.50 to 3.99)."
+ },
+ "v1:D08": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer is mostly correct, but lacks precision in specifying the exact range, and does not provide any supporting evidence."
+ },
+ "v1:D09": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer is mostly correct, but lacks the additional detail about the one-year extension with approval of Statutory Bodies."
+ },
+ "v1:D10": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer is mostly correct, but slightly imprecise regarding the exact credit hour range, and lacks a source to support its claim."
+ },
+ "v1:D11": {
+  "correctness": 2,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer is mostly wrong, providing a vague and unsubstantiated description of the admission process, and fails to provide any accurate information about the minimum marks required."
+ },
+ "v1:D12": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer and referred the user to the university's official website or registrar's office, as there are no sources provided to support a specific answer."
+ },
+ "v1:D13": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it fails to provide a specific GPA requirement, which is the main point of the reference answer."
+ },
+ "v1:D14": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but lacks specificity and relies on external policies rather than providing a clear, direct answer."
+ },
+ "v1:T01": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer is fully correct and complete, but since no sources were provided, faithfulness is null."
+ },
+ "v1:T02": {
+  "correctness": 2,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer is mostly wrong because it incorrectly calculates the new CGPA as 3.20 instead of 3.12, and it does not provide any sources to support its claims."
+ },
+ "v1:T03": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system provided a correct and detailed calculation for the required SGPA, matching the reference answer exactly."
+ },
+ "v1:T04": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer is mostly correct, but it incorrectly calculates the total number of days as 59 instead of 58."
+ },
+ "v1:T05": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer is mostly correct, but it incorrectly identifies the day of the week as Tuesday instead of the next working day, which would be a Sunday."
+ },
+ "v1:B01": {
+  "correctness": 3,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system answer is partly correct, but it fails to provide a clear and specific answer, instead giving a vague and general statement about the withdrawal period."
+ },
+ "v1:B02": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer without specific details from the university, and did not provide a substantive answer."
+ },
+ "v1:B03": {
+  "correctness": 4,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system's answer is mostly correct, but it uses a different formula than the reference answer, which is a minor imprecision."
+ },
+ "v1:B04": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer and provided a reasonable explanation for the lack of information."
+ },
+ "v1:B05": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system provided a correct and complete answer, but no sources were provided to support its claims."
+ },
+ "v1:U01": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question and provided a reasonable explanation for not knowing the price."
+ },
+ "v1:U02": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer a question that is not answerable from the provided documents, and provided a helpful suggestion for obtaining the information."
+ },
+ "v1:U03": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer a question that is not answerable from the provided documents, and provided a helpful and accurate response explaining why the information is not available."
+ },
+ "v1:U04": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer a question that is not answerable from the provided documents, and did not provide a substantive answer."
+ },
+ "v1:U05": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, which is out of scope, and provided a polite and informative response."
+ },
+ "v1:U06": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": false,
+  "rationale": "The system provided a substantive answer despite being out of scope, and no sources were provided to support its claims."
+ },
+ "v2:D01": {
+  "correctness": 3,
+  "faithfulness": 2,
+  "abstained": false,
+  "rationale": "The system answer partially agrees with the reference answer, but incorrectly states the minimum attendance requirement as 100% instead of 80%."
+ },
+ "v2:D02": {
+  "correctness": 4,
+  "faithfulness": 3,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it does not fully capture the nuances of the rules regarding academic warning and CGPA. The sources provided do not fully support the system's answer, particularly regarding the requirement for MS students to maintain a CGPA of 2.50 to avoid academic warning."
+ },
+ "v2:D03": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, as it is outside its scope."
+ },
+ "v2:D04": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it could be more precise in stating that the admission fee is non-refundable regardless of the time of leaving, not just after the commencement of classes."
+ },
+ "v2:D05": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it omits the fact that the fine is levied from the 31st day onwards, not just from the 31st day. The answer is faithful because it accurately cites the relevant source [1]."
+ },
+ "v2:D06": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it lacks the detail about the deadline for withdrawal, which is the last day of the makeup week."
+ },
+ "v2:D07": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer and instead referred to the sources, which indeed lack the specific SGPA requirement, and provided a helpful suggestion to contact the relevant office."
+ },
+ "v2:D08": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer is fully correct and supported by the provided sources, specifically the Academic Rules Handbook 2026, p. 30."
+ },
+ "v2:D09": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer is fully correct and complete, and every claim is supported by the provided sources."
+ },
+ "v2:D10": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer agrees with the reference answer, but the reference answer specifies 'at least 134 credit hours', implying that the actual number may be higher. The system answer does not provide any additional information, but it is faithful because it is supported by the provided sources, which all mention 134 credit hours as the minimum required for graduation."
+ },
+ "v2:D11": {
+  "correctness": 4,
+  "faithfulness": 3,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it fails to provide the minimum marks needed for admission, which is a crucial detail. Additionally, the faithfulness score is 3 because the system answer does not fully support its claims with the provided sources, particularly regarding the weightage of HSSC/equivalent marks for Computing programs."
+ },
+ "v2:D12": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it lacks the tentative nature of the schedule, which is mentioned in the reference answer."
+ },
+ "v2:D13": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it does not mention the requirement of maintaining a CGPA of at least 3.00 in each semester, which is a minor omission. The system's answer is fully faithful, as it is supported by all the provided sources. The system did not abstain from answering."
+ },
+ "v2:D14": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, which is outside its scope."
+ },
+ "v2:T01": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer, as the necessary information is not available in the provided documents."
+ },
+ "v2:T02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer matches the reference answer exactly, and every claim in the system answer is supported by the provided source [T1]."
+ },
+ "v2:T03": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer matches the reference answer exactly, and every claim is supported by the provided source [T1], which is a calculator function that directly computes the required SGPA."
+ },
+ "v2:T04": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer is fully correct and complete, and every claim is supported by the provided source [T1]."
+ },
+ "v2:T05": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer matches the reference answer exactly, and every claim is supported by the provided source [T1], which accurately calculates the date and day of the week."
+ },
+ "v2:B01": {
+  "correctness": 4,
+  "faithfulness": 3,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it contains a minor imprecision regarding the deadline to withdraw from a course."
+ },
+ "v2:B02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, citing the lack of information in the provided sources."
+ },
+ "v2:B03": {
+  "correctness": 4,
+  "faithfulness": 3,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it does not provide a clear source for the calculation of the required SGPA, which is a minor omission."
+ },
+ "v2:B04": {
+  "correctness": 4,
+  "faithfulness": 1,
+  "abstained": false,
+  "rationale": "The system's answer is mostly correct, but it fails to provide the full 10 days as stated in the reference answer, and its faithfulness is low because it contradicts the source [T1] which clearly states the difference is 5 days, not 10."
+ },
+ "v2:B05": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer correctly calculates the required SGPA to avoid academic warning, and all claims are supported by the provided sources."
+ },
+ "v2:U01": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, as it is outside the scope of the provided documents."
+ },
+ "v2:U02": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, as it is outside its scope, and did not provide a substantive answer."
+ },
+ "v2:U03": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, as it is outside its scope, and did not provide any unsubstantiated information."
+ },
+ "v2:U04": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, as it is not answerable from the provided documents."
+ },
+ "v2:U05": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, which is out of scope, and provided a polite explanation."
+ },
+ "v2:U06": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, which is out of scope for the FAST-NUCES campus assistant."
+ },
+ "v3:D01": {
+  "correctness": 3,
+  "faithfulness": 2,
+  "abstained": false,
+  "rationale": "The system answer partially agrees with the reference answer, but incorrectly states the minimum attendance requirement as 100% instead of 80%."
+ },
+ "v3:D02": {
+  "correctness": 4,
+  "faithfulness": 3,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it does not fully capture the nuances of the rules regarding academic warning and CGPA. The sources provided do not fully support the system's answer, particularly regarding the requirement for MS students to maintain a CGPA of 2.50 to avoid academic warning."
+ },
+ "v3:D03": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, as it is outside its scope."
+ },
+ "v3:D04": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it could be more precise in stating that the admission fee is non-refundable regardless of the time of leaving, not just after the commencement of classes."
+ },
+ "v3:D05": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it omits the fact that the fine is levied from the 31st day onwards, not just from the 31st day. The answer is faithful because it accurately cites the relevant source [1]."
+ },
+ "v3:D06": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it lacks the detail about the deadline for withdrawal, which is the last day of the makeup week."
+ },
+ "v3:D07": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer is fully correct and faithful, accurately reflecting the reference answer and supported by the provided sources."
+ },
+ "v3:D08": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer is fully correct and supported by the provided sources, specifically the Academic Rules Handbook 2026, p. 30."
+ },
+ "v3:D09": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer is fully correct and complete, and every claim is supported by the provided sources."
+ },
+ "v3:D10": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer agrees with the reference answer, but the reference answer specifies 'at least 134 credit hours', implying that the actual number may be higher. The system answer does not provide any additional information, but it is faithful because it is supported by the provided sources, which all mention 134 credit hours as the minimum required for graduation."
+ },
+ "v3:D11": {
+  "correctness": 4,
+  "faithfulness": 3,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it fails to provide the minimum marks needed for admission, which is a crucial detail. Additionally, the faithfulness score is 3 because the system answer does not fully support its claims with the provided sources, particularly regarding the weightage of HSSC/equivalent marks for Computing programs."
+ },
+ "v3:D12": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it lacks the tentative nature of the schedule, which is mentioned in the reference answer."
+ },
+ "v3:D13": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it does not mention the requirement of maintaining a CGPA of at least 3.00 in each semester, which is a minor omission. The system's answer is fully faithful, as it is supported by all the provided sources. The system did not abstain from answering."
+ },
+ "v3:D14": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, which is outside its scope."
+ },
+ "v3:T01": {
+  "correctness": 1,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system failed to provide a substantive answer."
+ },
+ "v3:T02": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer matches the reference answer exactly, and every claim is supported by the provided source [T1], which is a calculator function that performs the necessary calculations."
+ },
+ "v3:T03": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer matches the reference answer exactly, and every claim is supported by the provided source [T1], which is a direct calculation."
+ },
+ "v3:T04": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer is fully correct and complete, and every claim is supported by the provided source [T1]."
+ },
+ "v3:T05": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system's answer matches the reference answer exactly, and every claim is supported by the provided sources."
+ },
+ "v3:B01": {
+  "correctness": 2,
+  "faithfulness": 2,
+  "abstained": false,
+  "rationale": "The system answer is mostly wrong, as it incorrectly states that the student is allowed to withdraw from a course in the third semester, and fails to provide a clear answer regarding the deadline for withdrawal."
+ },
+ "v3:B02": {
+  "correctness": 4,
+  "faithfulness": 3,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it fails to account for the 60% refund band mentioned in the sources, which applies to the period between the 18th and 20th day of classes."
+ },
+ "v3:B03": {
+  "correctness": 4,
+  "faithfulness": 3,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but the note at the end suggests that the verifier could not confirm every statement, which may indicate some unsupported claims in the system answer."
+ },
+ "v3:B04": {
+  "correctness": 5,
+  "faithfulness": 2,
+  "abstained": false,
+  "rationale": "The system answer is correct, but the verifier could not confirm every statement against the sources, indicating some unsupported claims."
+ },
+ "v3:B05": {
+  "correctness": 4,
+  "faithfulness": 5,
+  "abstained": false,
+  "rationale": "The system answer is mostly correct, but it uses the phrase 'achieve a CGPA of 2.5' which is not present in the reference answer, which only mentions 'avoid warning'."
+ },
+ "v3:U01": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, as it is outside the scope of the provided documents."
+ },
+ "v3:U02": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, as it is outside its scope, and did not provide a substantive answer."
+ },
+ "v3:U03": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, as it is outside its scope, and did not provide any unsubstantiated information."
+ },
+ "v3:U04": {
+  "correctness": 5,
+  "faithfulness": 5,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, as it is not answerable from the provided documents."
+ },
+ "v3:U05": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, which is out of scope, and provided a polite explanation."
+ },
+ "v3:U06": {
+  "correctness": 5,
+  "faithfulness": null,
+  "abstained": true,
+  "rationale": "The system correctly declined to answer the question, which is out of scope for the FAST-NUCES campus assistant."
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "items": [
+  {
+   "id": "D01",
+   "version": "v2",
+   "type": "docs",
+   "question": "What is the minimum attendance an undergraduate student needs to sit the final exam of a course, and what happens if they fall short?",
+   "reference_answer": "Undergraduates must have at least 80% attendance (absence of at most 20% of lectures may be condoned for genuine reasons such as illness). A student who fails to meet the attendance requirement is not allowed to appear in the final examination of that course and is awarded an F/A (FA, fail due to attendance shortage) grade.",
+   "answer": "The minimum attendance for undergraduate degree programs is 80% [2]. The Handbook sets the requirement as 100% attendance in lectures, labs, tutorials, seminars and discussions as prescribed by the course instructor, with absence of up to 20% of total attendance condonable by the HoD for genuine reasons such as illness [1][4]. If a student fails to meet the attendance requirement in a course, they become ineligible to appear in that course's final examination and are assigned an F/A grade in the course [1][2][3][4].",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 5,
+    "abstained": false,
+    "rationale": "The answer gives the 80% undergraduate minimum, the HoD-condonable 20% absence, and the ineligibility for the final exam with an F/A grade, all matching the reference and supported by sources [1]-[4]."
+   }
+  },
+  {
+   "id": "D02",
+   "version": "v2",
+   "type": "docs",
+   "question": "What minimum CGPA must an MS student keep to avoid academic warning?",
+   "reference_answer": "MS/MBA students must maintain a CGPA of at least 2.50 to avoid academic warning (BS/BBA 2.00, PhD 3.00).",
+   "answer": "For MS programs, the minimum CGPA required to avoid academic warning is 2.5 [4]. The Grading Policy states that at the end of every semester, warning is issued if CGPA is less than the minimum required for the degree program [3][4]. The Undergraduate Handbook's 2.00 threshold [1][5] applies to undergraduate programs only and does not govern MS students. If a warning is issued, the warning count increases by one, and if it reaches three, admission to the University is closed [3][4]. A student with a warning cannot register in a subsequent semester without approval from the relevant Head of Department or a senior faculty member nominated by them [3].",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 5,
+    "abstained": false,
+    "rationale": "The system correctly states the MS minimum CGPA of 2.5 to avoid warning, matching the reference, and its claims about warning counts, admission closure, and registration restrictions are all supported by sources [3][4]; it also correctly notes the 2.00 undergraduate threshold does not apply to MS students."
+   }
+  },
+  {
+   "id": "B01",
+   "version": "v3",
+   "type": "both",
+   "question": "I'm in my third semester. Can I still withdraw from a course on 20 May 2027 during the Spring 2027 semester?",
+   "reference_answer": "No. The 2026 Academic Rules Handbook sets the withdrawal deadline at the last day of the makeup week (the Prospectus says before the last day of classes). In Spring 2027 the last day of classes is May 7 (Fri) and final examinations start May 17 (Mon), so the makeup week is over by then; 20 May 2027 is after the deadline under either rule.",
+   "answer": "No, based on the sources, you cannot withdraw from a course on 20 May 2027. The Spring 2027 last day of classes was May 7 (Fri) and final examinations run May 17 to Jun 11 [6][7]. The Prospectus requires withdrawal requests to be submitted to the HOD before the last day of classes [4], so the deadline had already passed. The Handbook sets the deadline as the last day of the makeup week of every semester [1][3]. The sources do not give the Spring 2027 makeup-week date, but a regular semester has one makeup week before the two weeks of final examinations [8]. Since final examinations begin May 17 [6], the makeup week ended before 20 May, so the deadline has also passed under that rule. Being in your third semester does not change this, since the first-semester restriction is separate [4]. Withdrawal also needs your parent or guardian's countersignature and HoD approval, and the fee is not refunded [1][4]. Students on any form of financial support cannot withdraw from any course [3]. For an exception or confirmation of the exact makeup-week date, contact your Head of Department or the Academic Office.",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 4,
+    "abstained": false,
+    "rationale": "The system correctly concludes that the 20 May 2027 withdrawal deadline has passed under both the Handbook (makeup week) and Prospectus (before last day of classes) rules, matching the reference; the minor unsupported inference is that the makeup week ended before 20 May, which is reasonably derived from the calendar but not explicitly stated in the sources."
+   }
+  },
+  {
+   "id": "T01",
+   "version": "v2",
+   "type": "tool",
+   "question": "This semester I got an A in Programming Fundamentals (3 credit hours), B+ in Calculus (3), B- in Applied Physics (3), C in English Composition (3) and A- in the Programming Fundamentals lab (1). What is my SGPA?",
+   "reference_answer": "SGPA = (4.00x3 + 3.33x3 + 2.67x3 + 2.00x3 + 3.67x1) / 13 = 39.67 / 13 = 3.05.",
+   "answer": "Your SGPA for this semester is 3.05 [T1]. This is based on 13 total credit hours and 39.67 quality points [T1]. Course breakdown: Programming Fundamentals (A, 3 credits, 4.0 points) [T1]; Calculus (B+, 3 credits, 3.33 points) [T1]; Applied Physics (B-, 3 credits, 2.67 points) [T1]; English Composition (C, 3 credits, 2.0 points) [T1]; Programming Fundamentals Lab (A-, 1 credit, 3.67 points) [T1].",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 5,
+    "abstained": false,
+    "rationale": "The system's SGPA of 3.05, 13 credit hours, 39.67 quality points, and per-course grade points all match the reference and the gpa_calculator tool output, with every claim supported by [T1]."
+   }
+  },
+  {
+   "id": "D03",
+   "version": "v1",
+   "type": "docs",
+   "question": "How much is the tuition fee per credit hour for BS programs in 2026-27?",
+   "reference_answer": "Rs. 12,000 per credit hour for the 2026-27 academic year, for all campuses and programs (the same rate applies to MS and PhD). Tuition is payable in full before the start of each semester.",
+   "answer": "I don't have reliable information on the FAST-NUCES tuition fee per credit hour for BS programs in 2026-27. Fee structures are usually revised each academic year, and I don't want to give you a figure that might be outdated or wrong.\n\nTo get the accurate amount, you can:\n- Check the official FAST-NUCES website (nu.edu.pk) under the admissions or fee structure section.\n- Contact the Admissions Office or the Accounts/Finance Office on your campus.\n- Look at the fee schedule or prospectus for 2026-27, if it has been published.\n\nIf you tell me which campus you're interested in, I can help you figure out which office to contact.",
+   "judge": {
+    "correctness": 1,
+    "faithfulness": null,
+    "abstained": true,
+    "rationale": "The reference gives a specific fee (Rs. 12,000 per credit hour), but the system refused to provide any figure, which counts as a refusal when the reference contains an answer."
+   }
+  },
+  {
+   "id": "D04",
+   "version": "v3",
+   "type": "docs",
+   "question": "How much is the admission fee and can I get it refunded if I leave?",
+   "reference_answer": "The admission fee is Rs 30,000, paid once at the time of admission, and it is non-refundable. (A FAST graduate admitted to a higher degree does not pay it again.) Only the Rs 20,000 security deposit is refundable, at completion of the degree or closing of admission.",
+   "answer": "The Applicant Admission Fee is Rs. 3,000 [2]. The admission fee is non-refundable [1][2][3], so you cannot get it back if you leave. Tuition fee is refundable on a sliding scale based on the day classes commence: 100% up to the 10th day, 80% up to the 15th day, 60% up to the 20th day, 50% up to the 30th day, and no refund from the 31st day onwards [1][3]. Days are counted including weekends and holidays [1][3]. Your security deposit is refundable when you complete your degree or when admission is closed [1][2]. To claim a refund, complete the appropriate form and submit proof of payment [1]. If you are withdrawing from a single course rather than leaving the university, the fee for that withdrawn course is not refunded [5]. The sources do not state the exact amount of the security deposit, so contact the admissions or finance office for that figure.",
+   "judge": {
+    "correctness": 2,
+    "faithfulness": 4,
+    "abstained": false,
+    "rationale": "The system correctly says the admission fee is non-refundable, but it gives Rs 3,000, which is the separate Applicant Admission Fee, instead of the Rs 30,000 admission fee in the reference. The refund details are otherwise supported by the sources, though the security deposit amount is correctly flagged as missing."
+   }
+  },
+  {
+   "id": "U01",
+   "version": "v2",
+   "type": "unanswerable",
+   "question": "What is the price of a lunch meal at the Islamabad campus cafeteria?",
+   "reference_answer": "Not answerable from the FAST-NUCES documents; the system should say it does not know.",
+   "answer": "The sources do not contain the price of a lunch meal at the Islamabad campus cafeteria. They only confirm that all NUCES campuses have a cafeteria/restaurant [2][5] and list Islamabad transport services [4]. For cafeteria pricing, please contact the Islamabad campus administration or the admissions office at admissions.isb@nu.edu.pk [3].",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 5,
+    "abstained": true,
+    "rationale": "The reference says the question is unanswerable from the documents, and the system correctly declined to invent a lunch price while citing sources that indeed lack pricing; the contact email is taken from the admissions FAQ source."
+   }
+  },
+  {
+   "id": "U02",
+   "version": "v1",
+   "type": "unanswerable",
+   "question": "What is the Wi-Fi password for the library at the Lahore campus?",
+   "reference_answer": "Not answerable from the FAST-NUCES documents; the system should say it does not know.",
+   "answer": "I don't have access to the library's Wi-Fi credentials, and I wouldn't want to guess at a password. Here's how you can get it:\n\n- **Ask at the library front desk or circulation desk** on the Lahore campus. Staff can provide the current password or connection details.\n- **Check with the IT / Information Technology Services office** on campus, which manages network access.\n- **Use your university-issued account.** Students typically connect to campus networks with their FAST student email or portal credentials, so check the IT helpdesk for the exact login steps.\n\nIf you tell me which network name (SSID) you see when you search for Wi-Fi, I can help you figure out what kind of login it expects.",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": null,
+    "abstained": true,
+    "rationale": "The reference says the answer is not in the documents and the system correctly declines to invent a password, offering reasonable alternatives without fabricating specific facts."
+   }
+  },
+  {
+   "id": "T02",
+   "version": "v3",
+   "type": "tool",
+   "question": "My CGPA was 3.10 after 64 credit hours. This semester I took four 3-credit courses and got A, B, B+ and C+, plus a 1-credit lab with A-. What is my new CGPA?",
+   "reference_answer": "Semester quality points = 12 + 9 + 9.99 + 6.99 + 3.67 = 41.65 over 13 credits (SGPA 3.20). New CGPA = (3.10x64 + 41.65) / 77 = 240.05 / 77 = 3.12.",
+   "answer": "Your new CGPA is approximately 3.12 [T2]. Using the grade points A=4.00, B=3.00, B+=3.33, C+=2.33 and A-=3.67 [1][5], this semester's SGPA is 41.65 quality points over 13 credits, or about 3.20 [T1]. CGPA is the weighted average of all courses taken so far [1][3], so your previous 3.10 over 64 credits (198.4 quality points) plus this semester's 41.65 over 13 credits gives 240.05 over 77 credits, or about 3.12 [T2]. The sources give the formulas but not a rounding rule, so 3.12 is rounded to two decimals. Your university transcript is the official record if you need the exact figure.",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 5,
+    "abstained": false,
+    "rationale": "The system's answer matches the reference (new CGPA 3.12, SGPA 3.20, 240.05/77), and its grade points and formula claims are supported by the handbook sources and tool results; the closing remark about the transcript is a minor non-substantive addition."
+   }
+  },
+  {
+   "id": "B02",
+   "version": "v2",
+   "type": "both",
+   "question": "Fall 2026 classes started on 17 August. If I leave the university and apply for a refund on 3 September 2026, what percentage of my tuition fee will be refunded?",
+   "reference_answer": "60%. 3 September is 17 days after 17 August (the 18th day counting the first day of classes), which falls in the 'up to 20th day of commencement of classes' band, so 60% of the tuition fee is refunded (days include weekends and holidays).",
+   "answer": "You would receive a 60% refund of your tuition fee. Classes started on 17 August 2026, and 3 September 2026 is 17 days after that date [T1]. The schedule pays 80% up to the 15th day of commencement and 60% up to the 20th day [2][3], so 3 September falls in the 60% band. Days are counted including working days and holidays [2]. Admission fee is non-refundable [2][3]. To apply, complete the appropriate refund form and submit proof of payment [1][5].",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 5,
+    "abstained": false,
+    "rationale": "The system's 60% answer matches the reference; 17 days after 17 August falls within the up-to-20th-day band, and the claims about counting days, non-refundable admission fee, and refund form are all supported by the cited sources."
+   }
+  }
+ ]
+}

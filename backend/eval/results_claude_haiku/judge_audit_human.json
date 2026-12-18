@@ -1,0 +1,177 @@
+{
+ "rows": [
+  {
+   "id": "D01",
+   "version": "v2",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 5,
+    "abstained": false,
+    "rationale": "The answer gives the 80% undergraduate minimum, the HoD-condonable 20% absence, and the ineligibility for the final exam with an F/A grade, all matching the reference and supported by sources [1]-[4]."
+   },
+   "human": {
+    "id": "D01",
+    "version": "v2",
+    "correctness": 5,
+    "faithfulness": 5
+   }
+  },
+  {
+   "id": "D02",
+   "version": "v2",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 5,
+    "abstained": false,
+    "rationale": "The system correctly states the MS minimum CGPA of 2.5 to avoid warning, matching the reference, and its claims about warning counts, admission closure, and registration restrictions are all supported by sources [3][4]; it also correctly notes the 2.00 undergraduate threshold does not apply to MS students."
+   },
+   "human": {
+    "id": "D02",
+    "version": "v2",
+    "correctness": 5,
+    "faithfulness": 5
+   }
+  },
+  {
+   "id": "B01",
+   "version": "v3",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 4,
+    "abstained": false,
+    "rationale": "The system correctly concludes that the 20 May 2027 withdrawal deadline has passed under both the Handbook (makeup week) and Prospectus (before last day of classes) rules, matching the reference; the minor unsupported inference is that the makeup week ended before 20 May, which is reasonably derived from the calendar but not explicitly stated in the sources."
+   },
+   "human": {
+    "id": "B01",
+    "version": "v3",
+    "correctness": 5,
+    "faithfulness": 5
+   }
+  },
+  {
+   "id": "T01",
+   "version": "v2",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 5,
+    "abstained": false,
+    "rationale": "The system's SGPA of 3.05, 13 credit hours, 39.67 quality points, and per-course grade points all match the reference and the gpa_calculator tool output, with every claim supported by [T1]."
+   },
+   "human": {
+    "id": "T01",
+    "version": "v2",
+    "correctness": 5,
+    "faithfulness": 5
+   }
+  },
+  {
+   "id": "D03",
+   "version": "v1",
+   "judge": {
+    "correctness": 1,
+    "faithfulness": null,
+    "abstained": true,
+    "rationale": "The reference gives a specific fee (Rs. 12,000 per credit hour), but the system refused to provide any figure, which counts as a refusal when the reference contains an answer."
+   },
+   "human": {
+    "id": "D03",
+    "version": "v1",
+    "correctness": 1,
+    "faithfulness": null
+   }
+  },
+  {
+   "id": "D04",
+   "version": "v3",
+   "judge": {
+    "correctness": 2,
+    "faithfulness": 4,
+    "abstained": false,
+    "rationale": "The system correctly says the admission fee is non-refundable, but it gives Rs 3,000, which is the separate Applicant Admission Fee, instead of the Rs 30,000 admission fee in the reference. The refund details are otherwise supported by the sources, though the security deposit amount is correctly flagged as missing."
+   },
+   "human": {
+    "id": "D04",
+    "version": "v3",
+    "correctness": 2,
+    "faithfulness": 5
+   }
+  },
+  {
+   "id": "U01",
+   "version": "v2",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 5,
+    "abstained": true,
+    "rationale": "The reference says the question is unanswerable from the documents, and the system correctly declined to invent a lunch price while citing sources that indeed lack pricing; the contact email is taken from the admissions FAQ source."
+   },
+   "human": {
+    "id": "U01",
+    "version": "v2",
+    "correctness": 5,
+    "faithfulness": 5
+   }
+  },
+  {
+   "id": "U02",
+   "version": "v1",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": null,
+    "abstained": true,
+    "rationale": "The reference says the answer is not in the documents and the system correctly declines to invent a password, offering reasonable alternatives without fabricating specific facts."
+   },
+   "human": {
+    "id": "U02",
+    "version": "v1",
+    "correctness": 5,
+    "faithfulness": null
+   }
+  },
+  {
+   "id": "T02",
+   "version": "v3",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 5,
+    "abstained": false,
+    "rationale": "The system's answer matches the reference (new CGPA 3.12, SGPA 3.20, 240.05/77), and its grade points and formula claims are supported by the handbook sources and tool results; the closing remark about the transcript is a minor non-substantive addition."
+   },
+   "human": {
+    "id": "T02",
+    "version": "v3",
+    "correctness": 5,
+    "faithfulness": 5
+   }
+  },
+  {
+   "id": "B02",
+   "version": "v2",
+   "judge": {
+    "correctness": 5,
+    "faithfulness": 5,
+    "abstained": false,
+    "rationale": "The system's 60% answer matches the reference; 17 days after 17 August falls within the up-to-20th-day band, and the claims about counting days, non-refundable admission fee, and refund form are all supported by the cited sources."
+   },
+   "human": {
+    "id": "B02",
+    "version": "v2",
+    "correctness": 5,
+    "faithfulness": 5
+   }
+  }
+ ],
+ "correctness": {
+  "n": 10,
+  "exact": 1.0,
+  "within_1": 1.0,
+  "mae": 0
+ },
+ "faithfulness": {
+  "n": 8,
+  "exact": 0.75,
+  "within_1": 1.0,
+  "mae": 0.25
+ },
+ "scorer": "Claude Code (Claude Opus 5.5) as an independent second scorer, using the judge's rubric against the reference answer and the cited sources; to be reviewed by the group"
+}

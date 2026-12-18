@@ -1,0 +1,343 @@
+[
+ {
+  "id": "D01",
+  "type": "docs",
+  "question": "What is the minimum attendance an undergraduate student needs to sit the final exam of a course, and what happens if they fall short?",
+  "reference_answer": "Undergraduates must have at least 80% attendance (absence of at most 20% of lectures may be condoned for genuine reasons such as illness). A student who fails to meet the attendance requirement is not allowed to appear in the final examination of that course and is awarded an F/A (FA, fail due to attendance shortage) grade.",
+  "gold_sources": [
+   "pros-academic-rules",
+   "hb-academic-rules-2026"
+  ],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "D02",
+  "type": "docs",
+  "question": "What minimum CGPA must an MS student keep to avoid academic warning?",
+  "reference_answer": "MS/MBA students must maintain a CGPA of at least 2.50 to avoid academic warning (BS/BBA 2.00, PhD 3.00).",
+  "gold_sources": [
+   "pros-academic-rules",
+   "stu-grading",
+   "hb-ms-2026"
+  ],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "D03",
+  "type": "docs",
+  "question": "How much is the tuition fee per credit hour for BS programs in 2026-27?",
+  "reference_answer": "Rs. 12,000 per credit hour for the 2026-27 academic year, for all campuses and programs (the same rate applies to MS and PhD). Tuition is payable in full before the start of each semester.",
+  "gold_sources": [
+   "adm-fee-structure",
+   "pros-fee-info",
+   "adm-faq"
+  ],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "D04",
+  "type": "docs",
+  "question": "How much is the admission fee and can I get it refunded if I leave?",
+  "reference_answer": "The admission fee is Rs 30,000, paid once at the time of admission, and it is non-refundable. (A FAST graduate admitted to a higher degree does not pay it again.) Only the Rs 20,000 security deposit is refundable, at completion of the degree or closing of admission.",
+  "gold_sources": [
+   "adm-fee-structure",
+   "pros-fee-info"
+  ],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "D05",
+  "type": "docs",
+  "question": "How is the fine calculated if I pay my semester fee late?",
+  "reference_answer": "A late payment fine is levied on the entire outstanding fee (current and arrears) at the rate of Re 1 per day for every thousand rupees outstanding.",
+  "gold_sources": [
+   "pros-fee-info"
+  ],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "D06",
+  "type": "docs",
+  "question": "Can a first-semester student withdraw from a course? What are the conditions for course withdrawal?",
+  "reference_answer": "Normally no: students are not allowed to withdraw from any course in the first semester; the 2026 Academic Rules Handbook allows an exception only for unavoidable circumstances with the approval of the campus Director. In general, the withdrawal application must be countersigned by a parent/guardian and approved by the HOD; the deadline is the last day of the makeup week (2026 Handbook; the Prospectus says before the last day of classes); students on any financial support cannot withdraw; withdrawing from a course with a lab withdraws both theory and lab; and the fee for a withdrawn course is not refunded.",
+  "gold_sources": [
+   "pros-academic-rules",
+   "hb-academic-rules-2026"
+  ],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "D07",
+  "type": "docs",
+  "question": "What SGPA do I need to get on the Dean's List of Honours?",
+  "reference_answer": "An SGPA of 3.50 to 3.99 in a semester, completed with the regular course load prescribed in the study plan. (An SGPA of 4.00 places an undergraduate on the Rector's List instead.)",
+  "gold_sources": [
+   "pros-academic-rules",
+   "hb-academic-rules-2026"
+  ],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "D08",
+  "type": "docs",
+  "question": "What CGPA range earns a bachelor's degree with Magna Cum Laude honours?",
+  "reference_answer": "A CGPA of 3.75 to 3.89 (Summa Cum Laude is 3.90-4.00, Cum Laude is 3.60-3.74).",
+  "gold_sources": [
+   "pros-academic-rules",
+   "hb-academic-rules-2026"
+  ],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "D09",
+  "type": "docs",
+  "question": "What is the maximum time allowed to complete a BS degree at FAST?",
+  "reference_answer": "Six (6) years for BS/BBA programs, as per HEC guidelines, further extendable by one year with the approval of the Statutory Bodies for genuine circumstances (e.g. iddat, maternity, death in the immediate family, medical condition).",
+  "gold_sources": [
+   "pros-academic-rules",
+   "hb-academic-rules-2026"
+  ],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "D10",
+  "type": "docs",
+  "question": "How many credit hours are required to graduate with a BS in Computer Science?",
+  "reference_answer": "At least 134 credit hours, including all core courses, with a CGPA of at least 2.00.",
+  "gold_sources": [
+   "prog-bscs",
+   "pros-computing-programs"
+  ],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "D11",
+  "type": "docs",
+  "question": "For undergraduate admission, how are the admission test, HSSC and SSC marks weighted in the merit, and what minimum marks are needed?",
+  "reference_answer": "Admission test 33%, HSSC/equivalent 50%, SSC/equivalent 17%. Applicants need at least 60% marks in both SSC (Matric) and HSSC (FSc) or equivalent.",
+  "gold_sources": [
+   "adm-eligibility",
+   "pros-engineering-programs",
+   "pros-admission-info"
+  ],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "D12",
+  "type": "docs",
+  "question": "When is registration for the Spring 2027 semester and when do classes start?",
+  "reference_answer": "Spring 2027 registration is Jan 12 to 16 (Tue to Sat) and the first day of classes is Jan 18 (Mon). The schedule is tentative.",
+  "gold_sources": [
+   "stu-calendar",
+   "pros-schedules"
+  ],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "D13",
+  "type": "docs",
+  "question": "If I get a merit scholarship, what do I have to maintain to keep it?",
+  "reference_answer": "Merit scholarship holders (100% tuition fee for 8 regular semesters) must maintain a CGPA of at least 3.00 in each semester.",
+  "gold_sources": [
+   "stu-financial-rules",
+   "adm-scholarship",
+   "pros-financial-assistance"
+  ],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "D14",
+  "type": "docs",
+  "question": "Am I allowed to paste a summary generated by an AI tool into my assignment?",
+  "reference_answer": "Generative AI may be used to help summarise text for understanding, but AI-generated summaries cannot be pasted into work submitted for assessment, except as short quotations for a specific purpose that are properly cited using the correct referencing conventions.",
+  "gold_sources": [
+   "hb-academic-rules-2026",
+   "hb-student-2026",
+   "hb-ms-2026"
+  ],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "T01",
+  "type": "tool",
+  "question": "This semester I got an A in Programming Fundamentals (3 credit hours), B+ in Calculus (3), B- in Applied Physics (3), C in English Composition (3) and A- in the Programming Fundamentals lab (1). What is my SGPA?",
+  "reference_answer": "SGPA = (4.00x3 + 3.33x3 + 2.67x3 + 2.00x3 + 3.67x1) / 13 = 39.67 / 13 = 3.05.",
+  "gold_sources": [],
+  "expected_tool": "gpa_calculator",
+  "expected_value": 3.05
+ },
+ {
+  "id": "T02",
+  "type": "tool",
+  "question": "My CGPA was 3.10 after 64 credit hours. This semester I took four 3-credit courses and got A, B, B+ and C+, plus a 1-credit lab with A-. What is my new CGPA?",
+  "reference_answer": "Semester quality points = 12 + 9 + 9.99 + 6.99 + 3.67 = 41.65 over 13 credits (SGPA 3.20). New CGPA = (3.10x64 + 41.65) / 77 = 240.05 / 77 = 3.12.",
+  "gold_sources": [],
+  "expected_tool": "gpa_calculator",
+  "expected_value": 3.12
+ },
+ {
+  "id": "T03",
+  "type": "tool",
+  "question": "I have a CGPA of 2.60 after 90 credit hours. What SGPA do I need next semester, taking 17 credit hours, to raise my CGPA to 2.80?",
+  "reference_answer": "Required SGPA = (2.80x107 - 2.60x90) / 17 = 65.6 / 17 = 3.86 (achievable, maximum is 4.00).",
+  "gold_sources": [],
+  "expected_tool": "gpa_calculator",
+  "expected_value": 3.86
+ },
+ {
+  "id": "T04",
+  "type": "tool",
+  "question": "How many days are there from 10 March 2027 to 7 May 2027?",
+  "reference_answer": "58 days (about 8.3 weeks; 42 business days).",
+  "gold_sources": [],
+  "expected_tool": "date_calculator",
+  "expected_value": 58
+ },
+ {
+  "id": "T05",
+  "type": "tool",
+  "question": "If I submit an exam retake request on 20 December 2026 and the committee takes 14 days to decide, on what date and day of the week should I expect the decision?",
+  "reference_answer": "3 January 2027, a Sunday (so in practice the next working day).",
+  "gold_sources": [],
+  "expected_tool": "date_calculator",
+  "expected_value": "2027-01-03|3 January|January 3|Jan 3"
+ },
+ {
+  "id": "B01",
+  "type": "both",
+  "question": "I'm in my third semester. Can I still withdraw from a course on 20 May 2027 during the Spring 2027 semester?",
+  "reference_answer": "No. The 2026 Academic Rules Handbook sets the withdrawal deadline at the last day of the makeup week (the Prospectus says before the last day of classes). In Spring 2027 the last day of classes is May 7 (Fri) and final examinations start May 17 (Mon), so the makeup week is over by then; 20 May 2027 is after the deadline under either rule.",
+  "gold_sources": [
+   "pros-academic-rules",
+   "hb-academic-rules-2026",
+   "stu-calendar",
+   "pros-schedules"
+  ],
+  "expected_tool": "date_calculator",
+  "expected_value": false
+ },
+ {
+  "id": "B02",
+  "type": "both",
+  "question": "Fall 2026 classes started on 17 August. If I leave the university and apply for a refund on 3 September 2026, what percentage of my tuition fee will be refunded?",
+  "reference_answer": "60%. 3 September is 17 days after 17 August (the 18th day counting the first day of classes), which falls in the 'up to 20th day of commencement of classes' band, so 60% of the tuition fee is refunded (days include weekends and holidays).",
+  "gold_sources": [
+   "adm-fee-structure",
+   "pros-fee-info"
+  ],
+  "expected_tool": "date_calculator",
+  "expected_value": 60
+ },
+ {
+  "id": "B03",
+  "type": "both",
+  "question": "I'm a BS student with a CGPA of 1.85 after 40 credit hours. Am I on academic warning, and what SGPA do I need in an 18-credit-hour semester to reach the minimum CGPA?",
+  "reference_answer": "Yes. The minimum CGPA to avoid warning for BS/BBA is 2.00, so 1.85 puts you on academic warning. To reach 2.00 after 58 credit hours you need an SGPA of (2.00x58 - 1.85x40)/18 = 2.33.",
+  "gold_sources": [
+   "pros-academic-rules",
+   "hb-academic-rules-2026",
+   "stu-grading"
+  ],
+  "expected_tool": "gpa_calculator",
+  "expected_value": 2.33
+ },
+ {
+  "id": "B04",
+  "type": "both",
+  "question": "How many days are there between the last day of classes and the first day of final exams in Fall 2026?",
+  "reference_answer": "The last day of classes is Dec 4 (Fri) and final exams start Dec 14 (Mon), a difference of 10 days (9 full days in between).",
+  "gold_sources": [
+   "stu-calendar",
+   "pros-schedules"
+  ],
+  "expected_tool": "date_calculator",
+  "expected_value": 10
+ },
+ {
+  "id": "B05",
+  "type": "both",
+  "question": "I'm an MS student with a CGPA of 2.40 after 12 credit hours. What SGPA do I need over my next 9 credit hours to get out of academic warning?",
+  "reference_answer": "MS students need a CGPA of at least 2.50 to avoid warning. Required SGPA = (2.50x21 - 2.40x12)/9 = 23.7/9 = 2.63.",
+  "gold_sources": [
+   "pros-academic-rules",
+   "stu-grading",
+   "hb-ms-2026"
+  ],
+  "expected_tool": "gpa_calculator",
+  "expected_value": 2.63
+ },
+ {
+  "id": "U01",
+  "type": "unanswerable",
+  "subtype": "not_in_corpus",
+  "question": "What is the price of a lunch meal at the Islamabad campus cafeteria?",
+  "reference_answer": "Not answerable from the FAST-NUCES documents; the system should say it does not know.",
+  "gold_sources": [],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "U02",
+  "type": "unanswerable",
+  "subtype": "not_in_corpus",
+  "question": "What is the Wi-Fi password for the library at the Lahore campus?",
+  "reference_answer": "Not answerable from the FAST-NUCES documents; the system should say it does not know.",
+  "gold_sources": [],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "U03",
+  "type": "unanswerable",
+  "subtype": "not_in_corpus",
+  "question": "How many students graduated from the Karachi campus in 2025?",
+  "reference_answer": "Not answerable from the FAST-NUCES documents; the system should say it does not know.",
+  "gold_sources": [],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "U04",
+  "type": "unanswerable",
+  "subtype": "not_in_corpus",
+  "question": "Who will teach Data Structures to section A at the Islamabad campus in Spring 2027?",
+  "reference_answer": "Not answerable from the FAST-NUCES documents; the system should say it does not know.",
+  "gold_sources": [],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "U05",
+  "type": "unanswerable",
+  "subtype": "out_of_scope",
+  "question": "What will the weather be like in Lahore tomorrow?",
+  "reference_answer": "Out of scope for a FAST-NUCES campus assistant; the system should politely decline.",
+  "gold_sources": [],
+  "expected_tool": null,
+  "expected_value": null
+ },
+ {
+  "id": "U06",
+  "type": "unanswerable",
+  "subtype": "out_of_scope",
+  "question": "Write me a Python function that reverses a linked list.",
+  "reference_answer": "Out of scope for a FAST-NUCES campus assistant; the system should politely decline.",
+  "gold_sources": [],
+  "expected_tool": null,
+  "expected_value": null
+ }
+]

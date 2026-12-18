@@ -1,0 +1,8 @@
+{
+ "documents": 40,
+ "chunks": 812,
+ "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+ "chunk_tokens": 240,
+ "chunk_overlap": 48,
+ "dim": 384
+}
